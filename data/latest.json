@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-28T14:09:58Z",
-  "last_successful_at": "2026-11-28T14:09:58Z",
+  "checked_at": "2026-11-29T14:11:48Z",
+  "last_successful_at": "2026-11-29T14:11:48Z",
   "collector": "RSS discovery; not retailer-account checkout verification",
   "sources": [
     {
@@ -9,14 +9,14 @@
       "name": "The Krazy Coupon Lady RSS",
       "ok": true,
       "offers": 306,
-      "checked_at": "2026-11-28T14:09:58Z"
+      "checked_at": "2026-11-29T14:11:48Z"
     },
     {
       "id": "slickdeals",
       "name": "Slickdeals frontpage RSS",
       "ok": true,
-      "offers": 2,
-      "checked_at": "2026-11-28T14:09:58Z"
+      "offers": 0,
+      "checked_at": "2026-11-29T14:11:48Z"
     }
   ],
   "leads": [
@@ -29,7 +29,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-11-17T15:58:00Z",
-      "discovered_at": "2026-11-28T14:09:58Z",
+      "discovered_at": "2026-11-29T14:11:48Z",
       "signals": [
         "Price/reward amount mentioned",
         "Mentions rewards"
@@ -47,46 +47,12 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-11-18T22:19:00Z",
-      "discovered_at": "2026-11-28T14:09:58Z",
+      "discovered_at": "2026-11-29T14:11:48Z",
       "signals": [
         "25% advertised",
         "Price/reward amount mentioned"
       ],
       "priority_score": 33,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "b0ed104c4246eaf0ff",
-      "store": "Walmart",
-      "title": "Select Walmart Stores: Call of Duty: Black Ops 6 (PS5 or Xbox Series X) $15 + Free S&H on $35+",
-      "description": "Select Walmart Stores have *Call of Duty: Black Ops 6* (PS5 or Xbox Series X) on sale for *$15*. *Shipping is free* w/ Walmart+ (30-day trial for $1) or on orders of $35+.",
-      "url": "https://slickdeals.net/f/20423355-call-of-duty-black-ops-6-xbox-one-series-x-or-ps5-15-walmart",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-11-28T11:04:08Z",
-      "discovered_at": "2026-11-28T14:09:58Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "1ae70de587a26c28ff",
-      "store": "Costco",
-      "title": "Costco Members: Apple MacBook Air: M5 Chip, 15.3\" Retina, 16GB RAM, 512GB SSD $1200 + Free S&H",
-      "description": "Costco Members: MacBook Air: 15.3\" Liquid Retina, M5 Chip, 16GB RAM, 512GB SSD https://www.costco.com/p/-/macboo...4000444232",
-      "url": "https://slickdeals.net/f/20412303-costco-members-macbook-air-15-3-liquid-retina-m5-chip-16gb-ram-512gb-ssd-1199-99",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-11-28T10:40:38Z",
-      "discovered_at": "2026-11-28T14:09:58Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
       "stage": "research_lead",
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
@@ -99,7 +65,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-11-18T14:27:00Z",
-      "discovered_at": "2026-11-28T14:09:58Z",
+      "discovered_at": "2026-11-29T14:11:48Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -116,7 +82,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-11-17T17:48:00Z",
-      "discovered_at": "2026-11-28T14:09:58Z",
+      "discovered_at": "2026-11-29T14:11:48Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -133,7 +99,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-11-17T17:37:00Z",
-      "discovered_at": "2026-11-28T14:09:58Z",
+      "discovered_at": "2026-11-29T14:11:48Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -150,7 +116,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-11-17T15:41:00Z",
-      "discovered_at": "2026-11-28T14:09:58Z",
+      "discovered_at": "2026-11-29T14:11:48Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -167,7 +133,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-11-17T15:08:00Z",
-      "discovered_at": "2026-11-28T14:09:58Z",
+      "discovered_at": "2026-11-29T14:11:48Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -184,7 +150,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-11-18T16:58:00Z",
-      "discovered_at": "2026-11-28T14:09:58Z",
+      "discovered_at": "2026-11-29T14:11:48Z",
       "signals": [],
       "priority_score": 0,
       "stage": "research_lead",
@@ -199,7 +165,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-11-18T14:45:00Z",
-      "discovered_at": "2026-11-28T14:09:58Z",
+      "discovered_at": "2026-11-29T14:11:48Z",
       "signals": [],
       "priority_score": 0,
       "stage": "research_lead",
@@ -208,19 +174,16 @@
   ],
   "reviewed_deals": [],
   "changes": {
-    "date": "2026-11-28",
-    "checked_at": "2026-11-28T14:09:58Z",
-    "new": 2,
+    "date": "2026-11-29",
+    "checked_at": "2026-11-29T14:11:48Z",
+    "new": 0,
     "changed": 0,
-    "no_longer_in_feed": 3,
-    "total_leads": 11,
+    "no_longer_in_feed": 2,
+    "total_leads": 9,
     "sources_successful": 2,
     "sources_total": 2
   },
-  "new_ids": [
-    "b0ed104c4246eaf0ff",
-    "1ae70de587a26c28ff"
-  ],
+  "new_ids": [],
   "updated_ids": [],
   "note": "Ranked deal values are only allowed for manually reviewed deals checked today. Feed leads are not confirmed coupon stacks."
 }
