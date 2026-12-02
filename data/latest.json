@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-01T15:20:02Z",
-  "last_successful_at": "2026-12-01T15:20:02Z",
+  "checked_at": "2026-12-02T15:22:45Z",
+  "last_successful_at": "2026-12-02T15:22:45Z",
   "collector": "RSS discovery; not retailer-account checkout verification",
   "sources": [
     {
@@ -9,44 +9,27 @@
       "name": "The Krazy Coupon Lady RSS",
       "ok": true,
       "offers": 0,
-      "checked_at": "2026-12-01T15:20:02Z"
+      "checked_at": "2026-12-02T15:22:45Z"
     },
     {
       "id": "slickdeals",
       "name": "Slickdeals frontpage RSS",
       "ok": true,
-      "offers": 6,
-      "checked_at": "2026-12-01T15:20:02Z"
+      "offers": 5,
+      "checked_at": "2026-12-02T15:22:45Z"
     }
   ],
   "leads": [
     {
-      "id": "078e001879ea0106d9",
-      "store": "Walmart",
-      "title": "ASUS ROG Strix G16 Laptop: i7 14650HX, 16\" 1200p, 16GB RAM, RTX 5070, 1TB SSD $1599 + Free S&H",
-      "description": "https://www.walmart.com/ip/G615JP...hbdg=L1800",
-      "url": "https://slickdeals.net/f/20441388-1600-fs-walmart-asus-rog-strix-g16-16-165hz-3ms-16-10-laptop-intel-core-i7-processor-14650hx-nvidia-geforce-rtx-5070-laptop-gpu-16gb-ram-1tb-ssd",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-01T14:29:24Z",
-      "discovered_at": "2026-12-01T15:20:02Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "b916aab9121bb9e9ff",
+      "id": "9a6d707db6fc981d6f",
       "store": "Target",
-      "title": "1125-Pc. LEGO Ideas Gremlins: Gizmo Building Set $77 + Free S/H",
-      "description": "LEGO Ideas Gremlins: Gizmo Building Set 21361 https://www.target.com/p/lego-ide...nk=sametab",
-      "url": "https://slickdeals.net/f/20445513-1125-pc-lego-ideas-gremlins-gizmo-building-set-77-free-s-h",
+      "title": "$100 Microsoft Xbox eGift Card (Email Delivery) $85",
+      "description": "* $100 [target.com] for *$85* * $50 [target.com] for *$42.5* * $25 [target.com] for *$21.25* * $15 [target.com] for *$12.75*",
+      "url": "https://slickdeals.net/f/20460477-100-microsoft-xbox-egift-card-email-delivery-85",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-01T14:07:52Z",
-      "discovered_at": "2026-12-01T15:20:02Z",
+      "published_at": "2026-12-02T14:11:29Z",
+      "discovered_at": "2026-12-02T15:22:45Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -55,15 +38,15 @@
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "fa109be391821be36e",
+      "id": "a2d6c4b3f3d6560974",
       "store": "Walmart",
-      "title": "Men's George Relaxed Fit 100% Rigid Cotton Denim Jeans (various colors/sizes) $10 + Free S&H on $35+",
-      "description": "https://www.walmart.com/ip/George...103?classT",
-      "url": "https://slickdeals.net/f/20441811-10-walmart-george-men-s-big-men-s-relaxed-fit-100-cotton-jeans-sizes-28-54",
+      "title": "WORKPRO 37\"x31.5\"x15.75\" Small Metal Garage Storage Cabinet w/ Locking Doors $80 + Free S/H",
+      "description": "GREAT STAR USA Direct via Walmart [walmart.com] has *WORKPRO 37\" Metal Garage Storage Cabinet w/ Locking Doors & 2 Adjustable Shelves (Black)* on sale for *$79.99*. *Shipping is free*. Today's...",
+      "url": "https://slickdeals.net/f/20459313-workpro-37-metal-garage-storage-cabinet-w-locking-doors-2-adjustable-shelves-black-79-99-free-shipping",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-01T13:52:13Z",
-      "discovered_at": "2026-12-01T15:20:02Z",
+      "published_at": "2026-12-02T12:25:36Z",
+      "discovered_at": "2026-12-02T15:22:45Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -72,15 +55,15 @@
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "21cdc8e7a07cca91ab",
-      "store": "Walmart",
-      "title": "24\" Official Pokemon Mew Soft Plush $25 + Free S&H on $35+",
-      "description": "Walmart has *24\" Official Pokemon Mew Soft Plush* on sale for *$25*. *Shipping is free* on orders $35+, otherwise, free shipping w/ Walmart+ Membership [Details]",
-      "url": "https://slickdeals.net/f/20441784-24-pok-mon-mew-plush-25-free-shipping-w-walmart-or-on-35",
+      "id": "008914c0d85d2cb10d",
+      "store": "Costco",
+      "title": "Costco Travel Offer: Book Qualifying 3-Day Car Rental & Earn $30 Costco Shop Card Rental Prices May Vary (Book thru 12/3 & Travel thru 1/31/27)",
+      "description": "$30 Digital Costco Shop Card for rental car reservation made on Costcotravel.com Reserve your vehicle today with zero upfront costs. Pay only when you arrive at the counter, and enjoy the...",
+      "url": "https://slickdeals.net/f/20449197-costco-travel-30-digital-shop-card-free-with-car-rental",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-01T13:26:29Z",
-      "discovered_at": "2026-12-01T15:20:02Z",
+      "published_at": "2026-12-02T12:22:59Z",
+      "discovered_at": "2026-12-02T15:22:45Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -89,15 +72,15 @@
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "88c1e663a4be4993cf",
-      "store": "Walmart",
-      "title": "Muk Luks 70\"x100\" Soft Extra Large Family Throw Blanket (various colors) $15 + Free S&H on $35+",
-      "description": "https://www.walmart.com/ip/ML-FM-...0234867133",
-      "url": "https://slickdeals.net/f/20448330-muk-luks-luxurious-and-soft-extra-large-100-x-70-family-throw-blanket-3-options-15",
+      "id": "79aedb995babcf5e32",
+      "store": "Costco",
+      "title": "Costco Members: $100 inKind One eGift Card (Email Delivery) $65",
+      "description": "Costco Wholesale has *$100 inKind One eGift Card* (Email Delivery) on sale for *$64.99*. Thanks to community member *MBP1* for finding this deal Note, must login to your Costco account w/ an...",
+      "url": "https://slickdeals.net/f/20454132-inkind-one-egift-card-64-99-for-100-costco",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-01T12:48:03Z",
-      "discovered_at": "2026-12-01T15:20:02Z",
+      "published_at": "2026-12-02T10:31:15Z",
+      "discovered_at": "2026-12-02T15:22:45Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -106,15 +89,15 @@
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "af25244e84cf9579df",
+      "id": "861d0963b273b5c206",
       "store": "Walmart",
-      "title": "Miles Davis: Kind of Blue (Limited Edition Blue LP Vinyl Album) $16.95 + Free S&H",
-      "description": "Speedy Hen LLC via Walmart has *Miles Davis: Kind of Blue* (Limited Edition 180g Blue LP Vinyl Album) on sale for *$16.94*. **Shipping is free**. Thanks to community member *katicj* for finding...",
-      "url": "https://slickdeals.net/f/20444097-miles-davis-kind-of-blue-limited-edition-blue-lp-vinyl-album-16-95-free-s-h",
+      "title": "24\" Official Pokemon Pikachu w/ Scarf and Hat Soft Plush $25 + Free S&H w/ $35+",
+      "description": "Free store pick up. Free shipping for Walmart+ Members or orders $35+ https://www.walmart.com/ip/seort/20000203185",
+      "url": "https://slickdeals.net/f/20458152-24-inch-official-pokemon-pikachu-plush-with-scarf-and-hat-25-walmart",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-01T12:46:54Z",
-      "discovered_at": "2026-12-01T15:20:02Z",
+      "published_at": "2026-12-02T10:30:38Z",
+      "discovered_at": "2026-12-02T15:22:45Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -125,22 +108,21 @@
   ],
   "reviewed_deals": [],
   "changes": {
-    "date": "2026-12-01",
-    "checked_at": "2026-12-01T15:20:02Z",
-    "new": 6,
+    "date": "2026-12-02",
+    "checked_at": "2026-12-02T15:22:45Z",
+    "new": 5,
     "changed": 0,
-    "no_longer_in_feed": 5,
-    "total_leads": 6,
+    "no_longer_in_feed": 6,
+    "total_leads": 5,
     "sources_successful": 2,
     "sources_total": 2
   },
   "new_ids": [
-    "078e001879ea0106d9",
-    "b916aab9121bb9e9ff",
-    "fa109be391821be36e",
-    "21cdc8e7a07cca91ab",
-    "88c1e663a4be4993cf",
-    "af25244e84cf9579df"
+    "9a6d707db6fc981d6f",
+    "a2d6c4b3f3d6560974",
+    "008914c0d85d2cb10d",
+    "79aedb995babcf5e32",
+    "861d0963b273b5c206"
   ],
   "updated_ids": [],
   "note": "Ranked deal values are only allowed for manually reviewed deals checked today. Feed leads are not confirmed coupon stacks."
