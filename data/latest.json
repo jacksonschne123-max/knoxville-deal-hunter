@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-02T15:22:45Z",
-  "last_successful_at": "2026-12-02T15:22:45Z",
+  "checked_at": "2026-12-03T15:37:17Z",
+  "last_successful_at": "2026-12-03T15:37:17Z",
   "collector": "RSS discovery; not retailer-account checkout verification",
   "sources": [
     {
@@ -9,44 +9,27 @@
       "name": "The Krazy Coupon Lady RSS",
       "ok": true,
       "offers": 0,
-      "checked_at": "2026-12-02T15:22:45Z"
+      "checked_at": "2026-12-03T15:37:17Z"
     },
     {
       "id": "slickdeals",
       "name": "Slickdeals frontpage RSS",
       "ok": true,
-      "offers": 5,
-      "checked_at": "2026-12-02T15:22:45Z"
+      "offers": 3,
+      "checked_at": "2026-12-03T15:37:17Z"
     }
   ],
   "leads": [
     {
-      "id": "9a6d707db6fc981d6f",
-      "store": "Target",
-      "title": "$100 Microsoft Xbox eGift Card (Email Delivery) $85",
-      "description": "* $100 [target.com] for *$85* * $50 [target.com] for *$42.5* * $25 [target.com] for *$21.25* * $15 [target.com] for *$12.75*",
-      "url": "https://slickdeals.net/f/20460477-100-microsoft-xbox-egift-card-email-delivery-85",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-02T14:11:29Z",
-      "discovered_at": "2026-12-02T15:22:45Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "a2d6c4b3f3d6560974",
+      "id": "668fe56949a7464c03",
       "store": "Walmart",
-      "title": "WORKPRO 37\"x31.5\"x15.75\" Small Metal Garage Storage Cabinet w/ Locking Doors $80 + Free S/H",
-      "description": "GREAT STAR USA Direct via Walmart [walmart.com] has *WORKPRO 37\" Metal Garage Storage Cabinet w/ Locking Doors & 2 Adjustable Shelves (Black)* on sale for *$79.99*. *Shipping is free*. Today's...",
-      "url": "https://slickdeals.net/f/20459313-workpro-37-metal-garage-storage-cabinet-w-locking-doors-2-adjustable-shelves-black-79-99-free-shipping",
+      "title": "Men's Chaps Summit Fair Isle Quarter Zip Fleece Jacket (various colors/sizes) $10 + Free S&H on $35+",
+      "description": "Walmart has Chaps Men's and Big Men's Summit Fair Isle Quarter Zip Fleece Jacket, Sizes S-2XL for $10 https://www.walmart.com/ip/Chaps-...026410659?",
+      "url": "https://slickdeals.net/f/20458035-chaps-men-s-and-big-men-s-summit-fair-isle-quarter-zip-fleece-jacket-sizes-s-2xl-10",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-02T12:25:36Z",
-      "discovered_at": "2026-12-02T15:22:45Z",
+      "published_at": "2026-12-03T14:19:49Z",
+      "discovered_at": "2026-12-03T15:37:17Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -55,49 +38,32 @@
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "008914c0d85d2cb10d",
-      "store": "Costco",
-      "title": "Costco Travel Offer: Book Qualifying 3-Day Car Rental & Earn $30 Costco Shop Card Rental Prices May Vary (Book thru 12/3 & Travel thru 1/31/27)",
-      "description": "$30 Digital Costco Shop Card for rental car reservation made on Costcotravel.com Reserve your vehicle today with zero upfront costs. Pay only when you arrive at the counter, and enjoy the...",
-      "url": "https://slickdeals.net/f/20449197-costco-travel-30-digital-shop-card-free-with-car-rental",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-02T12:22:59Z",
-      "discovered_at": "2026-12-02T15:22:45Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "79aedb995babcf5e32",
-      "store": "Costco",
-      "title": "Costco Members: $100 inKind One eGift Card (Email Delivery) $65",
-      "description": "Costco Wholesale has *$100 inKind One eGift Card* (Email Delivery) on sale for *$64.99*. Thanks to community member *MBP1* for finding this deal Note, must login to your Costco account w/ an...",
-      "url": "https://slickdeals.net/f/20454132-inkind-one-egift-card-64-99-for-100-costco",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-02T10:31:15Z",
-      "discovered_at": "2026-12-02T15:22:45Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "861d0963b273b5c206",
+      "id": "11ffb83c653bb6e780",
       "store": "Walmart",
-      "title": "24\" Official Pokemon Pikachu w/ Scarf and Hat Soft Plush $25 + Free S&H w/ $35+",
-      "description": "Free store pick up. Free shipping for Walmart+ Members or orders $35+ https://www.walmart.com/ip/seort/20000203185",
-      "url": "https://slickdeals.net/f/20458152-24-inch-official-pokemon-pikachu-plush-with-scarf-and-hat-25-walmart",
+      "title": "KingChii 456 sq. in Wood Pellet Smoker & Grill BBQ w/ Auto Temp Control (Bronze) $200 + Free S&H",
+      "description": "KingChii via Walmart [walmart.com] has *456 Sq.In KingChii Wood Pellet Smoker & Grill w/ Auto Temperature Control (Bronze)* on sale for *$199.99*. Shipping is free w/ Walmart+ ($1 trial available...",
+      "url": "https://slickdeals.net/f/20463837-456-sq-in-kingchii-wood-pellet-smoker-grill-w-auto-temperature-control-bronze-199-99-free-shipping-w-walmart-or-on-35",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-02T10:30:38Z",
-      "discovered_at": "2026-12-02T15:22:45Z",
+      "published_at": "2026-12-03T13:14:48Z",
+      "discovered_at": "2026-12-03T15:37:17Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "7cd682921e0cddfced",
+      "store": "Walmart",
+      "title": "Men's Goodyear Teton Outdoor Hiker Work Boots (various colors/sizes) $22.50 + Free S&H on $35+",
+      "description": "Walmart has Goodyear Men's Teton Ankle-High Lace-Up Outdoor Hiker Work Boots (5 Colors, Medium or Wide) on sale for $22.49. Shipping is free w/ Walmart+ (30-day trial for $1) or on orders of $35+. ...",
+      "url": "https://slickdeals.net/f/20463399-men-s-goodyear-teton-outdoor-hiker-work-boots-various-colors-sizes-22-50-free-s-h-on-35",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-03T12:35:22Z",
+      "discovered_at": "2026-12-03T15:37:17Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -108,21 +74,19 @@
   ],
   "reviewed_deals": [],
   "changes": {
-    "date": "2026-12-02",
-    "checked_at": "2026-12-02T15:22:45Z",
-    "new": 5,
+    "date": "2026-12-03",
+    "checked_at": "2026-12-03T15:37:17Z",
+    "new": 3,
     "changed": 0,
-    "no_longer_in_feed": 6,
-    "total_leads": 5,
+    "no_longer_in_feed": 5,
+    "total_leads": 3,
     "sources_successful": 2,
     "sources_total": 2
   },
   "new_ids": [
-    "9a6d707db6fc981d6f",
-    "a2d6c4b3f3d6560974",
-    "008914c0d85d2cb10d",
-    "79aedb995babcf5e32",
-    "861d0963b273b5c206"
+    "668fe56949a7464c03",
+    "11ffb83c653bb6e780",
+    "7cd682921e0cddfced"
   ],
   "updated_ids": [],
   "note": "Ranked deal values are only allowed for manually reviewed deals checked today. Feed leads are not confirmed coupon stacks."
