@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-03T15:37:17Z",
-  "last_successful_at": "2026-12-03T15:37:17Z",
+  "checked_at": "2026-12-04T14:26:49Z",
+  "last_successful_at": "2026-12-04T14:26:49Z",
   "collector": "RSS discovery; not retailer-account checkout verification",
   "sources": [
     {
@@ -9,27 +9,27 @@
       "name": "The Krazy Coupon Lady RSS",
       "ok": true,
       "offers": 0,
-      "checked_at": "2026-12-03T15:37:17Z"
+      "checked_at": "2026-12-04T14:26:49Z"
     },
     {
       "id": "slickdeals",
       "name": "Slickdeals frontpage RSS",
       "ok": true,
       "offers": 3,
-      "checked_at": "2026-12-03T15:37:17Z"
+      "checked_at": "2026-12-04T14:26:49Z"
     }
   ],
   "leads": [
     {
-      "id": "668fe56949a7464c03",
+      "id": "a346a2fd9629f77ee1",
       "store": "Walmart",
-      "title": "Men's Chaps Summit Fair Isle Quarter Zip Fleece Jacket (various colors/sizes) $10 + Free S&H on $35+",
-      "description": "Walmart has Chaps Men's and Big Men's Summit Fair Isle Quarter Zip Fleece Jacket, Sizes S-2XL for $10 https://www.walmart.com/ip/Chaps-...026410659?",
-      "url": "https://slickdeals.net/f/20458035-chaps-men-s-and-big-men-s-summit-fair-isle-quarter-zip-fleece-jacket-sizes-s-2xl-10",
+      "title": "Bark Toys: The Mandalorian Bounty Fetcher Durable Chewable Dog Toy $3.25 + Free S&H on $35+",
+      "description": "*Walmart* [walmart.com] has *BARK Star Wars The Mandalorian Bounty Fetcher Small Chew Dog Toy* on sale for *$3.24*. Shipping is free w/ Walmart+ ($1 trial available [walmart.com]) or on orders $35+.",
+      "url": "https://slickdeals.net/f/20469771-bark-star-wars-the-mandalorian-bounty-fetcher-small-chew-dog-toy-3-24-free-shipping-w-walmart-or-on-35",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-03T14:19:49Z",
-      "discovered_at": "2026-12-03T15:37:17Z",
+      "published_at": "2026-12-04T12:58:13Z",
+      "discovered_at": "2026-12-04T14:26:49Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -38,15 +38,15 @@
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "11ffb83c653bb6e780",
+      "id": "ee71c7a67d224fd6ff",
       "store": "Walmart",
-      "title": "KingChii 456 sq. in Wood Pellet Smoker & Grill BBQ w/ Auto Temp Control (Bronze) $200 + Free S&H",
-      "description": "KingChii via Walmart [walmart.com] has *456 Sq.In KingChii Wood Pellet Smoker & Grill w/ Auto Temperature Control (Bronze)* on sale for *$199.99*. Shipping is free w/ Walmart+ ($1 trial available...",
-      "url": "https://slickdeals.net/f/20463837-456-sq-in-kingchii-wood-pellet-smoker-grill-w-auto-temperature-control-bronze-199-99-free-shipping-w-walmart-or-on-35",
+      "title": "Men's Dearfoams Cozy Comfort Lounge Clog Slipper (Dark Grey) $10 + Free S&H on $35+",
+      "description": "https://www.walmart.com/ip/Dearfo...8235850605 TEMPERATURE REGULATING: No matter the weather, this style is sure to help you stay cozy or cool. MACHINE WASHABLE: Don't stress over spills; your...",
+      "url": "https://slickdeals.net/f/20471094-dearfoams-cozy-comfort-men-s-lounge-clog-slipper-grey-10",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-03T13:14:48Z",
-      "discovered_at": "2026-12-03T15:37:17Z",
+      "published_at": "2026-12-04T10:39:30Z",
+      "discovered_at": "2026-12-04T14:26:49Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -55,15 +55,15 @@
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "7cd682921e0cddfced",
-      "store": "Walmart",
-      "title": "Men's Goodyear Teton Outdoor Hiker Work Boots (various colors/sizes) $22.50 + Free S&H on $35+",
-      "description": "Walmart has Goodyear Men's Teton Ankle-High Lace-Up Outdoor Hiker Work Boots (5 Colors, Medium or Wide) on sale for $22.49. Shipping is free w/ Walmart+ (30-day trial for $1) or on orders of $35+. ...",
-      "url": "https://slickdeals.net/f/20463399-men-s-goodyear-teton-outdoor-hiker-work-boots-various-colors-sizes-22-50-free-s-h-on-35",
+      "id": "ad91c04b89aa2aad7e",
+      "store": "Target",
+      "title": "3-Pk Google Nest Wi-Fi Pro 6e AXE5400 Mesh Router (Snow) $220 + Free S&H",
+      "description": "Best Buy [bestbuy.com] has *Google - Nest Wi-fi Pro 6e AXE5400 Mesh Router (3-pack) - Snow* for *$219.99*. Target [target.com] has the 1-pack listed for $139.99. *Deal Info:*[LIST][*]Current...",
+      "url": "https://slickdeals.net/f/20460540-219-99-google-nest-wi-fi-pro-6e-axe5400-mesh-router-3-pack-snow",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-03T12:35:22Z",
-      "discovered_at": "2026-12-03T15:37:17Z",
+      "published_at": "2026-12-04T10:34:11Z",
+      "discovered_at": "2026-12-04T14:26:49Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -74,19 +74,19 @@
   ],
   "reviewed_deals": [],
   "changes": {
-    "date": "2026-12-03",
-    "checked_at": "2026-12-03T15:37:17Z",
+    "date": "2026-12-04",
+    "checked_at": "2026-12-04T14:26:49Z",
     "new": 3,
     "changed": 0,
-    "no_longer_in_feed": 5,
+    "no_longer_in_feed": 3,
     "total_leads": 3,
     "sources_successful": 2,
     "sources_total": 2
   },
   "new_ids": [
-    "668fe56949a7464c03",
-    "11ffb83c653bb6e780",
-    "7cd682921e0cddfced"
+    "a346a2fd9629f77ee1",
+    "ee71c7a67d224fd6ff",
+    "ad91c04b89aa2aad7e"
   ],
   "updated_ids": [],
   "note": "Ranked deal values are only allowed for manually reviewed deals checked today. Feed leads are not confirmed coupon stacks."
