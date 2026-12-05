@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-04T14:26:49Z",
-  "last_successful_at": "2026-12-04T14:26:49Z",
+  "checked_at": "2026-12-05T14:16:00Z",
+  "last_successful_at": "2026-12-05T14:16:00Z",
   "collector": "RSS discovery; not retailer-account checkout verification",
   "sources": [
     {
@@ -9,61 +9,81 @@
       "name": "The Krazy Coupon Lady RSS",
       "ok": true,
       "offers": 0,
-      "checked_at": "2026-12-04T14:26:49Z"
+      "checked_at": "2026-12-05T14:16:00Z"
     },
     {
       "id": "slickdeals",
       "name": "Slickdeals frontpage RSS",
       "ok": true,
-      "offers": 3,
-      "checked_at": "2026-12-04T14:26:49Z"
+      "offers": 4,
+      "checked_at": "2026-12-05T14:16:00Z"
     }
   ],
   "leads": [
     {
-      "id": "a346a2fd9629f77ee1",
-      "store": "Walmart",
-      "title": "Bark Toys: The Mandalorian Bounty Fetcher Durable Chewable Dog Toy $3.25 + Free S&H on $35+",
-      "description": "*Walmart* [walmart.com] has *BARK Star Wars The Mandalorian Bounty Fetcher Small Chew Dog Toy* on sale for *$3.24*. Shipping is free w/ Walmart+ ($1 trial available [walmart.com]) or on orders $35+.",
-      "url": "https://slickdeals.net/f/20469771-bark-star-wars-the-mandalorian-bounty-fetcher-small-chew-dog-toy-3-24-free-shipping-w-walmart-or-on-35",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-04T12:58:13Z",
-      "discovered_at": "2026-12-04T14:26:49Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "ee71c7a67d224fd6ff",
-      "store": "Walmart",
-      "title": "Men's Dearfoams Cozy Comfort Lounge Clog Slipper (Dark Grey) $10 + Free S&H on $35+",
-      "description": "https://www.walmart.com/ip/Dearfo...8235850605 TEMPERATURE REGULATING: No matter the weather, this style is sure to help you stay cozy or cool. MACHINE WASHABLE: Don't stress over spills; your...",
-      "url": "https://slickdeals.net/f/20471094-dearfoams-cozy-comfort-men-s-lounge-clog-slipper-grey-10",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-04T10:39:30Z",
-      "discovered_at": "2026-12-04T14:26:49Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "ad91c04b89aa2aad7e",
+      "id": "7831e9d033abdaddcc",
       "store": "Target",
-      "title": "3-Pk Google Nest Wi-Fi Pro 6e AXE5400 Mesh Router (Snow) $220 + Free S&H",
-      "description": "Best Buy [bestbuy.com] has *Google - Nest Wi-fi Pro 6e AXE5400 Mesh Router (3-pack) - Snow* for *$219.99*. Target [target.com] has the 1-pack listed for $139.99. *Deal Info:*[LIST][*]Current...",
-      "url": "https://slickdeals.net/f/20460540-219-99-google-nest-wi-fi-pro-6e-axe5400-mesh-router-3-pack-snow",
+      "title": "Target Gift Cards (Physical, Email or Mobile Delivery) 10% Off (Max $50 Discount; Valid thru 12/7)",
+      "description": "Target Circle: 10% off Target Gift Cards on 12/5-12/6 https://www.target.com/s?searchTe...alue=bf9zo",
+      "url": "https://slickdeals.net/f/20412330-target-circle-10-off-target-gift-cards-on-12-5-12-6",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-04T10:34:11Z",
-      "discovered_at": "2026-12-04T14:26:49Z",
+      "published_at": "2026-12-05T12:09:01Z",
+      "discovered_at": "2026-12-05T14:16:00Z",
+      "signals": [
+        "10% advertised",
+        "Price/reward amount mentioned",
+        "Mentions rewards"
+      ],
+      "priority_score": 53,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "54321003959115b2a0",
+      "store": "Walmart",
+      "title": "1.7-Oz NIVEA Soft Moisturizing Cream for Body, Face & Hands + $2 Walmart Cash $2.55 + Free Pickup",
+      "description": "Get Walmart Cash on up to 3 items per transaction when delivered. Offer expires 12/05/2026. Offer https://www.walmart.com/offer/ite...rId=250854 https://www.walmart.com/ip/NIVEA-...6451223047",
+      "url": "https://slickdeals.net/f/20474763-2-wm-cash-nivea-soft-moisturizing-cream-1-7-oz-2-54",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-05T09:24:44Z",
+      "discovered_at": "2026-12-05T14:16:00Z",
+      "signals": [
+        "Price/reward amount mentioned",
+        "Mentions rewards"
+      ],
+      "priority_score": 43,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "16e25490ee97b3c4ae",
+      "store": "Target",
+      "title": "Metaphor: ReFantazio: Standard Launch Edition (Nintendo Switch 2) $30",
+      "description": "Amazon has *Metaphor: ReFantazio: Standard Launch Edition* (Nintendo Switch 2) on sale for *$29.99*. *Shipping is free* with Prime or on $35+ orders. Alternatively, Target has *Metaphor:...",
+      "url": "https://slickdeals.net/f/20473392-29-99-metaphor-refantazio-standard-launch-edition-nintendo-switch-2-at-amazon",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-05T12:01:54Z",
+      "discovered_at": "2026-12-05T14:16:00Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "7b299144f214e35429",
+      "store": "Walmart",
+      "title": "80-Oz TAL Stainless Steel Ranger Insulated Water Bottle (Stainless) $6.20",
+      "description": "Walmart [walmart.com] has *80-Oz TAL Stainless Steel Ranger Insulated Water Bottle* on sale for *$6.18*. Shipping is free w/ Walmart+ ($1 trial available [walmart.com]) or on orders $35+. Product...",
+      "url": "https://slickdeals.net/f/20472597-80-oz-tal-stainless-steel-ranger-insulated-water-bottle-6-18-free-shipping-w-walmart-or-on-35",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-05T11:33:52Z",
+      "discovered_at": "2026-12-05T14:16:00Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -74,19 +94,20 @@
   ],
   "reviewed_deals": [],
   "changes": {
-    "date": "2026-12-04",
-    "checked_at": "2026-12-04T14:26:49Z",
-    "new": 3,
+    "date": "2026-12-05",
+    "checked_at": "2026-12-05T14:16:00Z",
+    "new": 4,
     "changed": 0,
     "no_longer_in_feed": 3,
-    "total_leads": 3,
+    "total_leads": 4,
     "sources_successful": 2,
     "sources_total": 2
   },
   "new_ids": [
-    "a346a2fd9629f77ee1",
-    "ee71c7a67d224fd6ff",
-    "ad91c04b89aa2aad7e"
+    "7831e9d033abdaddcc",
+    "54321003959115b2a0",
+    "16e25490ee97b3c4ae",
+    "7b299144f214e35429"
   ],
   "updated_ids": [],
   "note": "Ranked deal values are only allowed for manually reviewed deals checked today. Feed leads are not confirmed coupon stacks."
