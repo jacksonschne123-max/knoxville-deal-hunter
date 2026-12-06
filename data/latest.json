@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-05T14:16:00Z",
-  "last_successful_at": "2026-12-05T14:16:00Z",
+  "checked_at": "2026-12-06T14:09:49Z",
+  "last_successful_at": "2026-12-06T14:09:49Z",
   "collector": "RSS discovery; not retailer-account checkout verification",
   "sources": [
     {
@@ -9,46 +9,27 @@
       "name": "The Krazy Coupon Lady RSS",
       "ok": true,
       "offers": 0,
-      "checked_at": "2026-12-05T14:16:00Z"
+      "checked_at": "2026-12-06T14:09:49Z"
     },
     {
       "id": "slickdeals",
       "name": "Slickdeals frontpage RSS",
       "ok": true,
-      "offers": 4,
-      "checked_at": "2026-12-05T14:16:00Z"
+      "offers": 3,
+      "checked_at": "2026-12-06T14:09:49Z"
     }
   ],
   "leads": [
     {
-      "id": "7831e9d033abdaddcc",
+      "id": "1076d8dd7345528fde",
       "store": "Target",
-      "title": "Target Gift Cards (Physical, Email or Mobile Delivery) 10% Off (Max $50 Discount; Valid thru 12/7)",
-      "description": "Target Circle: 10% off Target Gift Cards on 12/5-12/6 https://www.target.com/s?searchTe...alue=bf9zo",
-      "url": "https://slickdeals.net/f/20412330-target-circle-10-off-target-gift-cards-on-12-5-12-6",
+      "title": "$100 One4All Gift Card (Various, Digital & Physical) + $10 Target eGC $100 + Free S&H",
+      "description": "https://www.target.com/p/one4all-...t=92784376 *STARTS SUNDAY to get bonus $10 Target EGC with this item.*",
+      "url": "https://slickdeals.net/f/20474172-target-12-6-12-spend-100-on-one4all-ultimate-gc-get-10-target-gc",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-05T12:09:01Z",
-      "discovered_at": "2026-12-05T14:16:00Z",
-      "signals": [
-        "10% advertised",
-        "Price/reward amount mentioned",
-        "Mentions rewards"
-      ],
-      "priority_score": 53,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "54321003959115b2a0",
-      "store": "Walmart",
-      "title": "1.7-Oz NIVEA Soft Moisturizing Cream for Body, Face & Hands + $2 Walmart Cash $2.55 + Free Pickup",
-      "description": "Get Walmart Cash on up to 3 items per transaction when delivered. Offer expires 12/05/2026. Offer https://www.walmart.com/offer/ite...rId=250854 https://www.walmart.com/ip/NIVEA-...6451223047",
-      "url": "https://slickdeals.net/f/20474763-2-wm-cash-nivea-soft-moisturizing-cream-1-7-oz-2-54",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-05T09:24:44Z",
-      "discovered_at": "2026-12-05T14:16:00Z",
+      "published_at": "2026-12-06T09:32:31Z",
+      "discovered_at": "2026-12-06T14:09:49Z",
       "signals": [
         "Price/reward amount mentioned",
         "Mentions rewards"
@@ -58,15 +39,15 @@
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "16e25490ee97b3c4ae",
-      "store": "Target",
-      "title": "Metaphor: ReFantazio: Standard Launch Edition (Nintendo Switch 2) $30",
-      "description": "Amazon has *Metaphor: ReFantazio: Standard Launch Edition* (Nintendo Switch 2) on sale for *$29.99*. *Shipping is free* with Prime or on $35+ orders. Alternatively, Target has *Metaphor:...",
-      "url": "https://slickdeals.net/f/20473392-29-99-metaphor-refantazio-standard-launch-edition-nintendo-switch-2-at-amazon",
+      "id": "6cf0f4c45191367f94",
+      "store": "Costco",
+      "title": "Select Costco Stores: Members: 18-Pc Snapware Pyrex Glass Food Storage Set $18 (In-Store only)",
+      "description": "https://www.costco.com/p/-/snapwa.../100358145 $7 OFF $7 manufacturer's savings is valid 11/19/26 through 12/20/26. While supplies last. Limit 5 per member. Spend $100 on select eligible...",
+      "url": "https://slickdeals.net/f/20478576-snapware-pyrex-18-piece-glass-food-storage-set-28-99-free-shipping-or-17-99-in-warehouse-price-costco-com",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-05T12:01:54Z",
-      "discovered_at": "2026-12-05T14:16:00Z",
+      "published_at": "2026-12-06T12:26:38Z",
+      "discovered_at": "2026-12-06T14:09:49Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -75,15 +56,15 @@
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "7b299144f214e35429",
+      "id": "00a66e7c0df93b7d9a",
       "store": "Walmart",
-      "title": "80-Oz TAL Stainless Steel Ranger Insulated Water Bottle (Stainless) $6.20",
-      "description": "Walmart [walmart.com] has *80-Oz TAL Stainless Steel Ranger Insulated Water Bottle* on sale for *$6.18*. Shipping is free w/ Walmart+ ($1 trial available [walmart.com]) or on orders $35+. Product...",
-      "url": "https://slickdeals.net/f/20472597-80-oz-tal-stainless-steel-ranger-insulated-water-bottle-6-18-free-shipping-w-walmart-or-on-35",
+      "title": "FLISSA Portable Multitool: 15-in-1 $16; 11-in-1 $12.85",
+      "description": "FLISSA 15-in-1 Portable Multitool with Pliers, Pocket Knife, Safety Locking System, Belt Clip and Sheath, for Camping, Survival, Outdoors $16 https://www.walmart.com/ip/FLISSA...5302174185 ...",
+      "url": "https://slickdeals.net/f/20478621-flissa-15-in-1-portable-multitool-with-pliers-16",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-05T11:33:52Z",
-      "discovered_at": "2026-12-05T14:16:00Z",
+      "published_at": "2026-12-06T10:28:52Z",
+      "discovered_at": "2026-12-06T14:09:49Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -94,20 +75,19 @@
   ],
   "reviewed_deals": [],
   "changes": {
-    "date": "2026-12-05",
-    "checked_at": "2026-12-05T14:16:00Z",
-    "new": 4,
+    "date": "2026-12-06",
+    "checked_at": "2026-12-06T14:09:49Z",
+    "new": 3,
     "changed": 0,
-    "no_longer_in_feed": 3,
-    "total_leads": 4,
+    "no_longer_in_feed": 4,
+    "total_leads": 3,
     "sources_successful": 2,
     "sources_total": 2
   },
   "new_ids": [
-    "7831e9d033abdaddcc",
-    "54321003959115b2a0",
-    "16e25490ee97b3c4ae",
-    "7b299144f214e35429"
+    "1076d8dd7345528fde",
+    "6cf0f4c45191367f94",
+    "00a66e7c0df93b7d9a"
   ],
   "updated_ids": [],
   "note": "Ranked deal values are only allowed for manually reviewed deals checked today. Feed leads are not confirmed coupon stacks."
