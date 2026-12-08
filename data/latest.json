@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-07T14:32:24Z",
-  "last_successful_at": "2026-12-07T14:32:24Z",
+  "checked_at": "2026-12-08T14:27:08Z",
+  "last_successful_at": "2026-12-08T14:27:08Z",
   "collector": "RSS discovery; not retailer-account checkout verification",
   "sources": [
     {
@@ -9,137 +9,48 @@
       "name": "The Krazy Coupon Lady RSS",
       "ok": true,
       "offers": 0,
-      "checked_at": "2026-12-07T14:32:24Z"
+      "checked_at": "2026-12-08T14:27:08Z"
     },
     {
       "id": "slickdeals",
       "name": "Slickdeals frontpage RSS",
       "ok": true,
-      "offers": 6,
-      "checked_at": "2026-12-07T14:32:24Z"
+      "offers": 1,
+      "checked_at": "2026-12-08T14:27:08Z"
     }
   ],
   "leads": [
     {
-      "id": "6c2e64b7978bc056e1",
-      "store": "CVS",
-      "title": "CVS Photo Offers: Photo Gifts, Photo Books, Photo Enlargements Services & More 50% Off + Free Pickup",
-      "description": "CVS Photo [cvs.com] has *50% Off Photo Products* when you use promo code 50PHOTO at checkout. Select free store pick up where stock permits. Includes: * Photo cards * Photo books * Photo...",
-      "url": "https://slickdeals.net/f/20485173-cvs-photo-50-off-photo-products-free-store-pickup",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-07T11:55:59Z",
-      "discovered_at": "2026-12-07T14:32:24Z",
-      "signals": [
-        "50% advertised"
-      ],
-      "priority_score": 50,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "b2c86f7f3ed3dc815f",
-      "store": "Dollar General",
-      "title": "Dollar General Stores: Holiday Gift Cards: Jimmy John's, Cabela's, Bass Pro Shop 10% Off & More (Valid thru 12/12)",
-      "description": "Dollar General Stores [Weekly Ad] is offering select *Physical Holiday Gift Cards* (various retailers) on sale listed below valid for *in-store purchase* only through December 12, 2026.",
-      "url": "https://slickdeals.net/f/20484054-dollar-general-stores-holiday-gift-cards-jimmy-john-s-cabela-s-bass-pro-shop-10-off-more-valid-thru-12-12",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-07T09:56:44Z",
-      "discovered_at": "2026-12-07T14:32:24Z",
-      "signals": [
-        "10% advertised",
-        "Mentions rewards"
-      ],
-      "priority_score": 45,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "49f60fedfffe28c8b3",
+      "id": "a0b52631c315c74af6",
       "store": "Walmart",
-      "title": "Ozark Trail Folding Hard-Arm Camping Chair w/ Carry Bag & Cup Holder (Dark Blue) $10",
-      "description": "Ozark Trail Folding Hard-Arm Camping Chair With Carry Bag and Cup Holder, Dark Blue $10 https://www.walmart.com/ip/Ozark-...9191368055",
-      "url": "https://slickdeals.net/f/20482665-ozark-trail-folding-hard-arm-camping-chair-w-carry-bag-cup-holder-dark-blue-10",
+      "title": "Dearfoams Men's Quilted Vamp Scuff Slipper (5 Colors) $8",
+      "description": "Walmart [walmart.com] has *Dearfoams Men's Quilted Vamp Scuff Slipper* on sale for *$8*. Shipping is free w/ Walmart+ ($1 trial available [walmart.com]) or on orders $35+. ...",
+      "url": "https://slickdeals.net/f/20495505-dearfoams-men-s-quilted-vamp-scuff-slipper-8-free-shipping-w-walmart-or-on-35",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-07T11:19:43Z",
-      "discovered_at": "2026-12-07T14:32:24Z",
+      "published_at": "2026-12-08T09:43:43Z",
+      "discovered_at": "2026-12-08T14:27:08Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
       "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "357fdc5a672b0f873b",
-      "store": "Walmart",
-      "title": "Fuggler 9\" Uncladimir Tootin Hairless Rat Butt Ugly Pets Plush Toy $5.10",
-      "description": "Walmart has *Fuggler 9\" Uncladimir Tootin Hairless Rat Butt Ugly Pets Plush Toy* on sale for *$5.09*. *Shipping is free* w/ Walmart+ ($1 trial available) or on orders $35+.",
-      "url": "https://slickdeals.net/f/20489142-fuggler-9-uncladimir-tootin-hairless-rat-butt-ugly-pets-plush-toy-5-09-free-shipping-w-walmart-or-on-35",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-07T10:43:32Z",
-      "discovered_at": "2026-12-07T14:32:24Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "64275765fdad68501b",
-      "store": "Walmart",
-      "title": "Disney/Pixar's Hoppers 11.5\" Workin' Out King George Animated Plush Toy $7.50 + Free S&H on $35+",
-      "description": "Walmart has *Disney/Pixar's Hoppers 11.5\" Workin' Out King George Animated Plush Toy* on sale for *$7.49*. *Shipping is free* on orders $35+, otherwise, free shipping w/ Walmart+ Membership [Details]",
-      "url": "https://slickdeals.net/f/20482527-disney-pixar-s-hoppers-11-5-workin-out-king-george-animated-plush-toy-7-50-free-s-h-on-35",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-07T08:32:26Z",
-      "discovered_at": "2026-12-07T14:32:24Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "abbc6bf52e1276b356",
-      "store": "Walgreens",
-      "title": "Walgreens Photo: 5-Ct 4\" x 6\" Photo Prints Free + Free Pickup",
-      "description": "Now live at 1am EST on App Should be live at 3am EST on PC (on 12/7/26) Walgreens.com [walgreens.com] has *5-Count 4x6 Glossy Photo Prints* for $1.95 - $1.95 w/ code FIVE46* = FREE*. Select free...",
-      "url": "https://slickdeals.net/f/20490006-walgreens-photo-5-count-4-x6-glossy-photo-prints-free-free-store-pickup",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-07T08:40:11Z",
-      "discovered_at": "2026-12-07T14:32:24Z",
-      "signals": [],
-      "priority_score": 0,
       "stage": "research_lead",
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     }
   ],
   "reviewed_deals": [],
   "changes": {
-    "date": "2026-12-07",
-    "checked_at": "2026-12-07T14:32:24Z",
-    "new": 6,
+    "date": "2026-12-08",
+    "checked_at": "2026-12-08T14:27:08Z",
+    "new": 1,
     "changed": 0,
-    "no_longer_in_feed": 3,
-    "total_leads": 6,
+    "no_longer_in_feed": 6,
+    "total_leads": 1,
     "sources_successful": 2,
     "sources_total": 2
   },
   "new_ids": [
-    "6c2e64b7978bc056e1",
-    "b2c86f7f3ed3dc815f",
-    "49f60fedfffe28c8b3",
-    "357fdc5a672b0f873b",
-    "64275765fdad68501b",
-    "abbc6bf52e1276b356"
+    "a0b52631c315c74af6"
   ],
   "updated_ids": [],
   "note": "Ranked deal values are only allowed for manually reviewed deals checked today. Feed leads are not confirmed coupon stacks."
