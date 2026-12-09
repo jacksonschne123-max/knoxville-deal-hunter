@@ -168,5 +168,15 @@
     "total_leads": 1,
     "sources_successful": 2,
     "sources_total": 2
+  },
+  {
+    "date": "2026-12-09",
+    "checked_at": "2026-12-09T15:01:47Z",
+    "new": 7,
+    "changed": 0,
+    "no_longer_in_feed": 1,
+    "total_leads": 7,
+    "sources_successful": 2,
+    "sources_total": 2
   }
 ]
