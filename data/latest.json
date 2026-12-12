@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-11T14:54:34Z",
-  "last_successful_at": "2026-12-11T14:54:34Z",
+  "checked_at": "2026-12-12T14:32:18Z",
+  "last_successful_at": "2026-12-12T14:32:18Z",
   "collector": "RSS discovery; not retailer-account checkout verification",
   "sources": [
     {
@@ -9,27 +9,45 @@
       "name": "The Krazy Coupon Lady RSS",
       "ok": true,
       "offers": 0,
-      "checked_at": "2026-12-11T14:54:34Z"
+      "checked_at": "2026-12-12T14:32:18Z"
     },
     {
       "id": "slickdeals",
       "name": "Slickdeals frontpage RSS",
       "ok": true,
-      "offers": 2,
-      "checked_at": "2026-12-11T14:54:34Z"
+      "offers": 3,
+      "checked_at": "2026-12-12T14:32:18Z"
     }
   ],
   "leads": [
     {
-      "id": "fa530ef10837b4be79",
-      "store": "Costco",
-      "title": "Costco Members: Toto Drake 2-Pc 1.28 GPF Elongated Toilet w/ Electronic Bidet Seat $500 + Free S&H",
-      "description": "https://www.costco.com/p/-/toto-d...4201048806 $300 OFF $300 manufacturer's savings is valid 12/11/26 through 12/12/26. While supplies last. Limit 5 per member. Buy 2+ Costco Direct items;...",
-      "url": "https://slickdeals.net/f/20514882-toto-drake-two-piece-elongated-toilet-with-electronic-bidet-seat-499-99-free-shipping-costco-com",
+      "id": "2974c8e1c14f57d1e4",
+      "store": "Walmart",
+      "title": "LEGO Technic Fast & Furious Mitsubishi Eclipse Car Kit + $11.70 Walmart Cash $52 + Free S/H",
+      "description": "LEGO Technic Fast and Furious Mitsubishi Eclipse Car - Building Set for Teens, Ages 14+ - Collectible Model Car Kit for Fans - Detailed Features - Gift for Birthdays - 42229 827 pcs $52 ... and...",
+      "url": "https://slickdeals.net/f/20517288-11-70-wm-cash-lego-technic-fast-and-furious-mitsubishi-eclipse-42229-52",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-11T14:39:32Z",
-      "discovered_at": "2026-12-11T14:54:34Z",
+      "published_at": "2026-12-12T13:26:42Z",
+      "discovered_at": "2026-12-12T14:32:18Z",
+      "signals": [
+        "Price/reward amount mentioned",
+        "Mentions rewards"
+      ],
+      "priority_score": 43,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "d787258ba4a4bdd4be",
+      "store": "Walmart",
+      "title": "George Men's & Big Men's Long-Sleeve Cotton Crewneck T-Shirt (Various) $5",
+      "description": "Walmart has *George Men's & Big Men's Long-Sleeve Cotton Crewneck T-Shirt* (Various Colors) on sale for *$5*. *Shipping is free* w/ Walmart+ (30-day trial for $1) or on orders of $35+.",
+      "url": "https://slickdeals.net/f/20517198-5-walmart-george-men-s-and-big-men-s-long-sleeve-cotton-crewneck-t-shirt-sizes-xs-3xl-big-2xb-6xb-tall-mt-4xlt-3-color-options",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-12T12:14:47Z",
+      "discovered_at": "2026-12-12T14:32:18Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -38,15 +56,15 @@
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "d799cc34ff1605af96",
-      "store": "Walmart",
-      "title": "Chaps Men's North Trail Full-Zip Fleece Jacket (4 Colors, Sizes: XS-3XL) $15",
-      "description": "Walmart [walmart.com] has *Chaps Men's North Trail Full-Zip Fleece Jacket * (4 Colors, Sizes: XS-3XL) on sale for *$15*. Shipping is free w/ Walmart+ ($1 trial available [walmart.com]) or on orders...",
-      "url": "https://slickdeals.net/f/20453328-chaps-men-s-north-trail-full-zip-fleece-jacket-4-colors-sizes-xs-3xl-15",
+      "id": "fc5ba2db59af7f5d38",
+      "store": "Costco",
+      "title": "Costco Members: Logitech MX Performance Keyboard & Mouse Combo $120 + Free S&H",
+      "description": "$30 manufacturer's savings is *valid 12/11/26 through 12/27/26*. While supplies last. Limit 5 per member. Combo Version without Palm rest. (with Palm rest combo price at $179.99 from BestBuy...",
+      "url": "https://slickdeals.net/f/20519925-costco-members-logitech-mx-performance-keyboard-and-mouse-combo-until-12-27-2026-119-99",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-11T12:27:04Z",
-      "discovered_at": "2026-12-11T14:54:34Z",
+      "published_at": "2026-12-12T08:34:55Z",
+      "discovered_at": "2026-12-12T14:32:18Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -57,18 +75,19 @@
   ],
   "reviewed_deals": [],
   "changes": {
-    "date": "2026-12-11",
-    "checked_at": "2026-12-11T14:54:34Z",
-    "new": 2,
+    "date": "2026-12-12",
+    "checked_at": "2026-12-12T14:32:18Z",
+    "new": 3,
     "changed": 0,
     "no_longer_in_feed": 2,
-    "total_leads": 2,
+    "total_leads": 3,
     "sources_successful": 2,
     "sources_total": 2
   },
   "new_ids": [
-    "fa530ef10837b4be79",
-    "d799cc34ff1605af96"
+    "2974c8e1c14f57d1e4",
+    "d787258ba4a4bdd4be",
+    "fc5ba2db59af7f5d38"
   ],
   "updated_ids": [],
   "note": "Ranked deal values are only allowed for manually reviewed deals checked today. Feed leads are not confirmed coupon stacks."
