@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-14T15:00:39Z",
-  "last_successful_at": "2026-12-14T15:00:39Z",
+  "checked_at": "2026-12-15T14:56:44Z",
+  "last_successful_at": "2026-12-15T14:56:44Z",
   "collector": "RSS discovery; not retailer-account checkout verification",
   "sources": [
     {
@@ -9,61 +9,44 @@
       "name": "The Krazy Coupon Lady RSS",
       "ok": true,
       "offers": 0,
-      "checked_at": "2026-12-14T15:00:39Z"
+      "checked_at": "2026-12-15T14:56:44Z"
     },
     {
       "id": "slickdeals",
       "name": "Slickdeals frontpage RSS",
       "ok": true,
-      "offers": 4,
-      "checked_at": "2026-12-14T15:00:39Z"
+      "offers": 6,
+      "checked_at": "2026-12-15T14:56:44Z"
     }
   ],
   "leads": [
     {
-      "id": "d1806a0da85d7c62f9",
+      "id": "0eafcda0410e9ac560",
       "store": "Target",
-      "title": "Valor Mortis (PS5 or Xbox Series X) $30 + Free S&H on $35+",
-      "description": "Free store pick up (where available). Free shipping for Target Circle 360 Members or orders $35+ PlayStation 5 [target.com] Xbox Series X [target.com]",
-      "url": "https://slickdeals.net/f/20524281-valor-mortis-ps5-or-xbox-series-x-30-free-s-h-on-35",
+      "title": "Uber/Uber Eats eGift Cards (Email Delivery) 15% Off (Valid 12/15 Only)",
+      "description": "available in value 15-250 https://www.target.com/p/uber-and...t=91030504",
+      "url": "https://slickdeals.net/f/20534850-uber-uber-eats-egift-cards-email-delivery-15-off-valid-12-15-only",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-14T13:19:41Z",
-      "discovered_at": "2026-12-14T15:00:39Z",
+      "published_at": "2026-12-15T13:42:57Z",
+      "discovered_at": "2026-12-15T14:56:44Z",
       "signals": [
-        "Price/reward amount mentioned"
+        "15% advertised"
       ],
-      "priority_score": 8,
+      "priority_score": 15,
       "stage": "research_lead",
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "29009fe06daf187e13",
-      "store": "Costco",
-      "title": "Costco Members: 27\" MSI QD-OLED 1440p 240Hz 0.03ms Gaming Monitor $300 + Free S&H",
-      "description": "https://www.costco.com/p/-/4201021105?la=&",
-      "url": "https://slickdeals.net/f/20527050-300-costco-members-msi-27-gaming-qhd-qd-oled-240hz-0-03ms-nvidia-g-sync-amd-freesync-monitor",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-14T10:16:03Z",
-      "discovered_at": "2026-12-14T15:00:39Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "12fe239418f950e979",
+      "id": "7096e0b6093d4321bd",
       "store": "Walmart",
-      "title": "Grinch Men’s Plush Clog Slipper (Green or Black) $5",
-      "description": "Walmart has *Grinch Men's Plush Clog Slipper* (Green or Black) on sale for *$5*. *Shipping is free* w/ Walmart+ (30-day trial for $1) or on orders of $35+.",
-      "url": "https://slickdeals.net/f/20527905-grinch-men-s-plush-clog-slipper-green-or-black-5",
+      "title": "166-Pc. LEGO Creator 3 in 1 Cute Hamster with a Flower Building Set $7",
+      "description": "Walmart [walmart.com] has *166-Pc LEGO Creator 3 in 1 Cute Hamster w/ a Flower* (31376) for *$6.99*. *Shipping is free* w/ Walmart+ or on orders $35+",
+      "url": "https://slickdeals.net/f/20534736-166-pc-lego-creator-3-in-1-cute-hamster-with-a-flower-building-set-7",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-14T10:11:19Z",
-      "discovered_at": "2026-12-14T15:00:39Z",
+      "published_at": "2026-12-15T14:43:19Z",
+      "discovered_at": "2026-12-15T14:56:44Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -72,37 +55,92 @@
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "834380d6ff55bc18a1",
-      "store": "Walgreens",
-      "title": "Walgreens Photo: Retro Mini Custom Photo Prints (Rectangle or Square) 2 for Free + Free Pickup",
-      "description": "Walgreens Photo [walgreens.com] offers its *Retro Mini Custom Photo Prints* (Rectangle or Square Prints) on sale 2 for $1.98 - $1.98 when you apply coupon code RAD2 at checkout = *2 for Free*. Select...",
-      "url": "https://slickdeals.net/f/20528574-walgreens-photo-retro-mini-custom-photo-prints-2-for-free-free-store-pickup",
+      "id": "0e0ac60adff2ec0820",
+      "store": "Walmart",
+      "title": "Chaps Men's Sport Coat: Green $30.80 or Blue Plaid $30",
+      "description": "Chaps Men's Classic Fit Sport Coat (2 Colors) from *$29.99* Free shipping w/ Walmart+ or on orders $35+. _Available_ * Blue [walmart.com] *$29.99* * Green [walmart.com] *$30.78* _Key...",
+      "url": "https://slickdeals.net/f/20532603-chaps-men-s-classic-fit-sport-coat-2-colors-from-29-99",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-14T12:40:59Z",
-      "discovered_at": "2026-12-14T15:00:39Z",
-      "signals": [],
-      "priority_score": 0,
+      "published_at": "2026-12-15T11:03:03Z",
+      "discovered_at": "2026-12-15T14:56:44Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "9f347741d89823b20d",
+      "store": "Walmart",
+      "title": "Red Dead Redemption 2 (PS4 or Xbox One) $14.95",
+      "description": "Walmart - Free store pick up. Free shipping for Walmart+ Members or orders $35+ PlayStation 4 [walmart.com] Xbox One [walmart.com] GameStop - Free store pick up PlayStation 4 [gamestop.com]...",
+      "url": "https://slickdeals.net/f/20528592-red-dead-redemption-2-ps4-xbox-one-14-97",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-15T10:25:39Z",
+      "discovered_at": "2026-12-15T14:56:44Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "cd2c2eefb3bf4ae9c6",
+      "store": "Walmart",
+      "title": "Select Locations: 3-Pc Hyper Tough Magnetic Tray & Magnetic Pick-Up Tool Set $6 + Free Pickup",
+      "description": "Walmart has Hyper Tough 3-Piece Magnetic Tray & Magnetic Pick-Up Tool Set for $6. Store pickup is free or shipping is free for WM+ members or on orders $35+. ...",
+      "url": "https://slickdeals.net/f/20528889-6-wm-hyper-tough-3-piece-magnetic-tray-magnetic-pick-up-tool-set",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-15T10:18:37Z",
+      "discovered_at": "2026-12-15T14:56:44Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "de800e269db453b4b4",
+      "store": "Target",
+      "title": "1313-Pc. LEGO Technic Porsche 911 GT3 R Rexy AO Racing Car Building Set $120 + Free S/H",
+      "description": "https://www.target.com/p/lego-tec...A-94756794 DIMENSIONS – This 1,313-piece LEGO Technic set features a Porsche race car measuring over 4 in. (10 cm) high, 15 in. (39 cm) long and 6.5 in. (16 cm)...",
+      "url": "https://slickdeals.net/f/20533410-lego-technic-porsche-911-gt3-r-rexy-ao-racing-car-42224-119-99",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-15T09:57:27Z",
+      "discovered_at": "2026-12-15T14:56:44Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
       "stage": "research_lead",
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     }
   ],
   "reviewed_deals": [],
   "changes": {
-    "date": "2026-12-14",
-    "checked_at": "2026-12-14T15:00:39Z",
-    "new": 4,
+    "date": "2026-12-15",
+    "checked_at": "2026-12-15T14:56:44Z",
+    "new": 6,
     "changed": 0,
-    "no_longer_in_feed": 3,
-    "total_leads": 4,
+    "no_longer_in_feed": 4,
+    "total_leads": 6,
     "sources_successful": 2,
     "sources_total": 2
   },
   "new_ids": [
-    "d1806a0da85d7c62f9",
-    "29009fe06daf187e13",
-    "12fe239418f950e979",
-    "834380d6ff55bc18a1"
+    "0eafcda0410e9ac560",
+    "7096e0b6093d4321bd",
+    "0e0ac60adff2ec0820",
+    "9f347741d89823b20d",
+    "cd2c2eefb3bf4ae9c6",
+    "de800e269db453b4b4"
   ],
   "updated_ids": [],
   "note": "Ranked deal values are only allowed for manually reviewed deals checked today. Feed leads are not confirmed coupon stacks."
