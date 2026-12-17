@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-16T14:00:16Z",
-  "last_successful_at": "2026-12-16T14:00:16Z",
+  "checked_at": "2026-12-17T14:01:47Z",
+  "last_successful_at": "2026-12-17T14:01:47Z",
   "collector": "RSS discovery; not retailer-account checkout verification",
   "sources": [
     {
@@ -9,27 +9,27 @@
       "name": "The Krazy Coupon Lady RSS",
       "ok": true,
       "offers": 0,
-      "checked_at": "2026-12-16T14:00:16Z"
+      "checked_at": "2026-12-17T14:01:47Z"
     },
     {
       "id": "slickdeals",
       "name": "Slickdeals frontpage RSS",
       "ok": true,
-      "offers": 3,
-      "checked_at": "2026-12-16T14:00:16Z"
+      "offers": 5,
+      "checked_at": "2026-12-17T14:01:47Z"
     }
   ],
   "leads": [
     {
-      "id": "c0ee559ff3e3d9f449",
-      "store": "Target",
-      "title": "46mm Apple Watch Series 11 GPS + Cellular Slate Titanium Case w/ Black Sport Band $350 + Free S&H",
-      "description": "It was $399.99 around Black Friday with Sport Band., so an even better deal now. https://www.target.com/p/apple-wa...nk=sametab",
-      "url": "https://slickdeals.net/f/20539710-46mm-apple-watch-series-11-gps-cellular-slate-titanium-case-w-black-sport-band-350-free-s-h",
+      "id": "957a71369e06e416ac",
+      "store": "Costco",
+      "title": "Costco Members: 11\" 256GB Apple iPad Air M4 Chip Wi-Fi Tablet $700 + Free S&H",
+      "description": "Costco Wholesale has for their *Members*: *11\" 256GB Apple iPad Air M4 Chip Wi-Fi Tablet* (2026, 2 Colors) on sale for *$699.99*. *Shipping is free*. Thanks to Community Member *MellowCatfish6336*...",
+      "url": "https://slickdeals.net/f/20544168-apple-ipad-air-11-m4-2026-256gb-wi-fi-7-12gb-ram-space-gray-purple-699-99",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-16T12:10:26Z",
-      "discovered_at": "2026-12-16T14:00:16Z",
+      "published_at": "2026-12-17T11:20:13Z",
+      "discovered_at": "2026-12-17T14:01:47Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -38,15 +38,15 @@
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "b7b08a48d8e7866cee",
-      "store": "Walmart",
-      "title": "Dockers Mens Carlton Chukka Boot $25",
-      "description": "Walmart has *Dockers Men's Chukka Boots* (Cedar/Brown, Medium or Wide) on sale for *$24.99*. *Shipping is free* with Walmart+ (30-day trial for $1) or orders $35 or more, or select store pickup...",
-      "url": "https://slickdeals.net/f/20537928-dockers-mens-carlton-chukka-boot-25",
+      "id": "89505fa905715b9c5d",
+      "store": "Walgreens",
+      "title": "Walgreens Photo Offer: 10-Ct 3.5\"x1.75\" Walgreens Custom Photo Gift Tags $1 + Free Pickup",
+      "description": "Walgreens offers custom photo 3.5 x 1.75 gift tags [walgreens.com], 10 for $1 when you apply promo code: *26CARDS* in cart. Free same day pickup where available (seems VERY limited) or free ship...",
+      "url": "https://slickdeals.net/f/20546016-walgreens-photos-custom-photo-gift-tags-10-for-1",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-16T11:54:22Z",
-      "discovered_at": "2026-12-16T14:00:16Z",
+      "published_at": "2026-12-17T09:43:08Z",
+      "discovered_at": "2026-12-17T14:01:47Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -55,38 +55,72 @@
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "31d0cda811a8a32735",
-      "store": "Walmart",
-      "title": "Mossy Oak 3\" D2 Steel Blade EDC Folding Pocket Knife w/ Pocket Clip (Orange) $9.40 + Free S&H on $35+",
-      "description": "https://www.walmart.com/ip/Mossy-...9515369278 link to Orange color, red is 20c extra",
-      "url": "https://slickdeals.net/f/20538066-9-39-fs-walmart-by-great-star-mossy-oak-folding-pocket-knife-3-d2-steel-blade-crossbar-lock-lightweight-edc-knife-with-pocket-clip",
+      "id": "f1cc52e781a469b704",
+      "store": "Costco",
+      "title": "Costco Members: 4-Pk First Alert Advanced Precision Detection Smoke Alarm $65 + Free S&H",
+      "description": "https://www.costco.com/p/-/first-...4000293593",
+      "url": "https://slickdeals.net/f/20543121-65-costco-hardwired-first-alert-advanced-precision-detection-smoke-alarm-4-pack",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-16T09:52:56Z",
-      "discovered_at": "2026-12-16T14:00:16Z",
+      "published_at": "2026-12-17T08:22:11Z",
+      "discovered_at": "2026-12-17T14:01:47Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
       "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "badfafa0c6ca22f6ab",
+      "store": "Costco",
+      "title": "Costco Members: 55\" TCL QM6K Pro Series QD-Mini LED 4K 144Hz Smart Google TV $420 + Free S&H",
+      "description": "Costco [costco.com] has TCL 55\" Class - QM6K Pro Series - 4K UHD QD-Mini LED Smart TV for $418 through 12/17/26. - *now $419.99* Specs: Resolution: 4K Ultra HD (3840 x 2160) Refresh Rate: 144Hz...",
+      "url": "https://slickdeals.net/f/20542566-costco-55-tcl-qm6k-pro-qled-mini-led-4k-hdr-144hz-smart-google-tv-418",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-17T08:06:34Z",
+      "discovered_at": "2026-12-17T14:01:47Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "32a81665448aecac87",
+      "store": "Walgreens",
+      "title": "Walgreens Photo Offer: 5-Ct 4\"x6\" Walgreens Custom Photo Prints (Glossy/Matte) Free to Claim + Free Same-Day Pickup Only",
+      "description": "Now live at 1am EST on App Should be live at 3am EST on PC (on 12/17/26) Walgreens.com [walgreens.com] has *5-Count 4x6 Glossy Photo Prints* for $1.95 - $1.95 w/ code GET5* = FREE*. Select free...",
+      "url": "https://slickdeals.net/f/20546604-walgreens-photo-5-count-4-x6-glossy-photo-prints-free-free-store-pickup",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-17T09:15:31Z",
+      "discovered_at": "2026-12-17T14:01:47Z",
+      "signals": [],
+      "priority_score": 0,
       "stage": "research_lead",
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     }
   ],
   "reviewed_deals": [],
   "changes": {
-    "date": "2026-12-16",
-    "checked_at": "2026-12-16T14:00:16Z",
-    "new": 3,
+    "date": "2026-12-17",
+    "checked_at": "2026-12-17T14:01:47Z",
+    "new": 5,
     "changed": 0,
-    "no_longer_in_feed": 6,
-    "total_leads": 3,
+    "no_longer_in_feed": 3,
+    "total_leads": 5,
     "sources_successful": 2,
     "sources_total": 2
   },
   "new_ids": [
-    "c0ee559ff3e3d9f449",
-    "b7b08a48d8e7866cee",
-    "31d0cda811a8a32735"
+    "957a71369e06e416ac",
+    "89505fa905715b9c5d",
+    "f1cc52e781a469b704",
+    "badfafa0c6ca22f6ab",
+    "32a81665448aecac87"
   ],
   "updated_ids": [],
   "note": "Ranked deal values are only allowed for manually reviewed deals checked today. Feed leads are not confirmed coupon stacks."
