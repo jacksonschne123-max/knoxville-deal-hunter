@@ -1,35 +1,35 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-17T14:01:47Z",
-  "last_successful_at": "2026-12-17T14:01:47Z",
+  "checked_at": "2026-12-18T13:57:24Z",
+  "last_successful_at": "2026-12-18T13:57:24Z",
   "collector": "RSS discovery; not retailer-account checkout verification",
   "sources": [
     {
       "id": "kcl",
       "name": "The Krazy Coupon Lady RSS",
       "ok": true,
-      "offers": 0,
-      "checked_at": "2026-12-17T14:01:47Z"
+      "offers": 204,
+      "checked_at": "2026-12-18T13:57:24Z"
     },
     {
       "id": "slickdeals",
       "name": "Slickdeals frontpage RSS",
       "ok": true,
-      "offers": 5,
-      "checked_at": "2026-12-17T14:01:47Z"
+      "offers": 4,
+      "checked_at": "2026-12-18T13:57:24Z"
     }
   ],
   "leads": [
     {
-      "id": "957a71369e06e416ac",
-      "store": "Costco",
-      "title": "Costco Members: 11\" 256GB Apple iPad Air M4 Chip Wi-Fi Tablet $700 + Free S&H",
-      "description": "Costco Wholesale has for their *Members*: *11\" 256GB Apple iPad Air M4 Chip Wi-Fi Tablet* (2026, 2 Colors) on sale for *$699.99*. *Shipping is free*. Thanks to Community Member *MellowCatfish6336*...",
-      "url": "https://slickdeals.net/f/20544168-apple-ipad-air-11-m4-2026-256gb-wi-fi-7-12gb-ram-space-gray-purple-699-99",
+      "id": "68a2b02d3b732af493",
+      "store": "Walmart",
+      "title": "Star Wars: Pop It! Mini Sensory Game (Darth Vader) $1.95 + Free S&H on $35+",
+      "description": "https://www.walmart.com/ip/Pop-It.../679949923",
+      "url": "https://slickdeals.net/f/20522802-pop-it-mini-star-wars-darth-vader-1-93",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-17T11:20:13Z",
-      "discovered_at": "2026-12-17T14:01:47Z",
+      "published_at": "2026-12-18T12:17:30Z",
+      "discovered_at": "2026-12-18T13:57:24Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -38,15 +38,134 @@
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "89505fa905715b9c5d",
+      "id": "02ceae6b8706fb1e5c",
+      "store": "Walmart",
+      "title": "WORKPRO 12V Cordless Rotary Tool Kit $30",
+      "description": "WORKPRO 12V Cordless Rotary Tool Kit, 5 Variable Speeds, Powerful Engraver, Sander, Polisher, Easy Change Accessories, Craft Tool Fulfilled by Walmart, 90 day return to store....",
+      "url": "https://slickdeals.net/f/20550438-workpro-12v-cordless-rotary-tool-kit-29-99-fs-with-walmart",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-18T09:40:44Z",
+      "discovered_at": "2026-12-18T13:57:24Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "275b9285c2d6f2b966",
+      "store": "Walmart",
+      "title": "Reebok Men's 3-in-1 Systems Ski Jacket (3 Colors) from $30",
+      "description": "Premier Brands NYC via Walmart has Reebok Men's & Big Men's Systems Ski Jacket, Sizes S-3XL for as low as $29.98 https://www.walmart.com/ip/Reebok...258258775?",
+      "url": "https://slickdeals.net/f/20551932-reebok-men-s-big-men-s-systems-ski-jacket-sizes-s-3xl-29-98",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-18T08:53:36Z",
+      "discovered_at": "2026-12-18T13:57:24Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "ce66337f27bdf090ab",
+      "store": "Walmart",
+      "title": "RMS Viral Mystery Squishy Dumpling Toy (Dot Cake Edition) $4.95",
+      "description": "Walmart has *RMS Viral Mystery Squishy Dumpling Toy* (Dot Cake Edition) for *$4.97*. *Shipping is free* w/ Walmart+ (30-day trial for $1) or on orders of $35+.",
+      "url": "https://slickdeals.net/f/20551737-viral-mystery-squishy-dumpling-dot-cake-edition-toy-for-ages-3-rms-4-97-at-walmart",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-18T08:30:04Z",
+      "discovered_at": "2026-12-18T13:57:24Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "8c012dba13e65b07a8",
+      "store": "Dollar General",
+      "title": "Dollar General Saturday Deals: $0.98 Classico, Cheetos, 7UP, and More",
+      "description": "",
+      "url": "https://thekrazycouponlady.com/2026/12/16/dollar-general-saturday-deals-0-98-classico-cheetos-7up-and-more/",
+      "source": "The Krazy Coupon Lady RSS",
+      "source_id": "kcl",
+      "published_at": "2026-12-16T15:38:00Z",
+      "discovered_at": "2026-12-18T13:57:24Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "28c237afdf05e1b4a5",
+      "store": "Kroger",
+      "title": "Head & Shoulders Hair Care, Only $9.99 at Kroger With Coupon ($5 Savings)",
+      "description": "",
+      "url": "https://thekrazycouponlady.com/2026/12/16/head-and-shoulders-hair-care-only-9-99-at-kroger-with-coupon-5-savings/",
+      "source": "The Krazy Coupon Lady RSS",
+      "source_id": "kcl",
+      "published_at": "2026-12-16T13:15:00Z",
+      "discovered_at": "2026-12-18T13:57:24Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "58d9b0c33eaa9a78e7",
+      "store": "Kroger",
+      "title": "Old Spice Body Wash or Deodorant, Only $5.99 at Kroger With App Coupon",
+      "description": "",
+      "url": "https://thekrazycouponlady.com/2026/12/16/old-spice-body-wash-or-deodorant-only-5-99-at-kroger-with-app-coupon/",
+      "source": "The Krazy Coupon Lady RSS",
+      "source_id": "kcl",
+      "published_at": "2026-12-16T13:11:00Z",
+      "discovered_at": "2026-12-18T13:57:24Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "2697075ff5ff63793c",
+      "store": "CVS",
+      "title": "CVS Shopping Haul: Pay Under $10 for $51 Worth of Items",
+      "description": "",
+      "url": "https://thekrazycouponlady.com/2026/12/16/cvs-shopping-haul-pay-under-10-for-51-worth-of-items/",
+      "source": "The Krazy Coupon Lady RSS",
+      "source_id": "kcl",
+      "published_at": "2026-12-16T12:39:00Z",
+      "discovered_at": "2026-12-18T13:57:24Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "614d746720a8391a13",
       "store": "Walgreens",
-      "title": "Walgreens Photo Offer: 10-Ct 3.5\"x1.75\" Walgreens Custom Photo Gift Tags $1 + Free Pickup",
-      "description": "Walgreens offers custom photo 3.5 x 1.75 gift tags [walgreens.com], 10 for $1 when you apply promo code: *26CARDS* in cart. Free same day pickup where available (seems VERY limited) or free ship...",
-      "url": "https://slickdeals.net/f/20546016-walgreens-photos-custom-photo-gift-tags-10-for-1",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-17T09:43:08Z",
-      "discovered_at": "2026-12-17T14:01:47Z",
+      "title": "Walgreens Shopping Haul: $71.92 Worth of Personal Care for $10.16",
+      "description": "",
+      "url": "https://thekrazycouponlady.com/2026/12/15/walgreens-shopping-haul-71-92-worth-of-personal-care-for-10-16/",
+      "source": "The Krazy Coupon Lady RSS",
+      "source_id": "kcl",
+      "published_at": "2026-12-15T18:01:00Z",
+      "discovered_at": "2026-12-18T13:57:24Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -55,72 +174,45 @@
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "f1cc52e781a469b704",
-      "store": "Costco",
-      "title": "Costco Members: 4-Pk First Alert Advanced Precision Detection Smoke Alarm $65 + Free S&H",
-      "description": "https://www.costco.com/p/-/first-...4000293593",
-      "url": "https://slickdeals.net/f/20543121-65-costco-hardwired-first-alert-advanced-precision-detection-smoke-alarm-4-pack",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-17T08:22:11Z",
-      "discovered_at": "2026-12-17T14:01:47Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "badfafa0c6ca22f6ab",
-      "store": "Costco",
-      "title": "Costco Members: 55\" TCL QM6K Pro Series QD-Mini LED 4K 144Hz Smart Google TV $420 + Free S&H",
-      "description": "Costco [costco.com] has TCL 55\" Class - QM6K Pro Series - 4K UHD QD-Mini LED Smart TV for $418 through 12/17/26. - *now $419.99* Specs: Resolution: 4K Ultra HD (3840 x 2160) Refresh Rate: 144Hz...",
-      "url": "https://slickdeals.net/f/20542566-costco-55-tcl-qm6k-pro-qled-mini-led-4k-hdr-144hz-smart-google-tv-418",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-17T08:06:34Z",
-      "discovered_at": "2026-12-17T14:01:47Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "32a81665448aecac87",
+      "id": "8fede7196ee8468397",
       "store": "Walgreens",
-      "title": "Walgreens Photo Offer: 5-Ct 4\"x6\" Walgreens Custom Photo Prints (Glossy/Matte) Free to Claim + Free Same-Day Pickup Only",
-      "description": "Now live at 1am EST on App Should be live at 3am EST on PC (on 12/17/26) Walgreens.com [walgreens.com] has *5-Count 4x6 Glossy Photo Prints* for $1.95 - $1.95 w/ code GET5* = FREE*. Select free...",
-      "url": "https://slickdeals.net/f/20546604-walgreens-photo-5-count-4-x6-glossy-photo-prints-free-free-store-pickup",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-17T09:15:31Z",
-      "discovered_at": "2026-12-17T14:01:47Z",
-      "signals": [],
-      "priority_score": 0,
+      "title": "Score 2 Covergirl Eyeliners for Free and Powder for $0.74 Each at Walgreens",
+      "description": "",
+      "url": "https://thekrazycouponlady.com/2026/12/14/score-2-covergirl-eyeliners-for-free-and-powder-for-0-74-each-at-walgreens/",
+      "source": "The Krazy Coupon Lady RSS",
+      "source_id": "kcl",
+      "published_at": "2026-12-14T18:54:00Z",
+      "discovered_at": "2026-12-18T13:57:24Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
       "stage": "research_lead",
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     }
   ],
   "reviewed_deals": [],
   "changes": {
-    "date": "2026-12-17",
-    "checked_at": "2026-12-17T14:01:47Z",
-    "new": 5,
+    "date": "2026-12-18",
+    "checked_at": "2026-12-18T13:57:24Z",
+    "new": 10,
     "changed": 0,
-    "no_longer_in_feed": 3,
-    "total_leads": 5,
+    "no_longer_in_feed": 5,
+    "total_leads": 10,
     "sources_successful": 2,
     "sources_total": 2
   },
   "new_ids": [
-    "957a71369e06e416ac",
-    "89505fa905715b9c5d",
-    "f1cc52e781a469b704",
-    "badfafa0c6ca22f6ab",
-    "32a81665448aecac87"
+    "68a2b02d3b732af493",
+    "02ceae6b8706fb1e5c",
+    "275b9285c2d6f2b966",
+    "ce66337f27bdf090ab",
+    "8c012dba13e65b07a8",
+    "28c237afdf05e1b4a5",
+    "58d9b0c33eaa9a78e7",
+    "2697075ff5ff63793c",
+    "614d746720a8391a13",
+    "8fede7196ee8468397"
   ],
   "updated_ids": [],
   "note": "Ranked deal values are only allowed for manually reviewed deals checked today. Feed leads are not confirmed coupon stacks."
