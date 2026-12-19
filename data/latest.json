@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-18T13:57:24Z",
-  "last_successful_at": "2026-12-18T13:57:24Z",
+  "checked_at": "2026-12-19T13:44:37Z",
+  "last_successful_at": "2026-12-19T13:44:37Z",
   "collector": "RSS discovery; not retailer-account checkout verification",
   "sources": [
     {
@@ -9,78 +9,27 @@
       "name": "The Krazy Coupon Lady RSS",
       "ok": true,
       "offers": 204,
-      "checked_at": "2026-12-18T13:57:24Z"
+      "checked_at": "2026-12-19T13:44:37Z"
     },
     {
       "id": "slickdeals",
       "name": "Slickdeals frontpage RSS",
       "ok": true,
-      "offers": 4,
-      "checked_at": "2026-12-18T13:57:24Z"
+      "offers": 1,
+      "checked_at": "2026-12-19T13:44:37Z"
     }
   ],
   "leads": [
     {
-      "id": "68a2b02d3b732af493",
+      "id": "9bb4e396417c642a5e",
       "store": "Walmart",
-      "title": "Star Wars: Pop It! Mini Sensory Game (Darth Vader) $1.95 + Free S&H on $35+",
-      "description": "https://www.walmart.com/ip/Pop-It.../679949923",
-      "url": "https://slickdeals.net/f/20522802-pop-it-mini-star-wars-darth-vader-1-93",
+      "title": "Select Walmart Stores: MLB The Show 26 (PS5) $19.95 & More",
+      "description": "Walmart [walmart.com] has *MLB The Show 26* (PS5) for *$19.97*. *Shipping is free* w/ Walmart+ or on orders $35+",
+      "url": "https://slickdeals.net/f/20508645-mlb-the-show-26-ps5-19-97-free-shipping-w-walmart-or-on-35",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-18T12:17:30Z",
-      "discovered_at": "2026-12-18T13:57:24Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "02ceae6b8706fb1e5c",
-      "store": "Walmart",
-      "title": "WORKPRO 12V Cordless Rotary Tool Kit $30",
-      "description": "WORKPRO 12V Cordless Rotary Tool Kit, 5 Variable Speeds, Powerful Engraver, Sander, Polisher, Easy Change Accessories, Craft Tool Fulfilled by Walmart, 90 day return to store....",
-      "url": "https://slickdeals.net/f/20550438-workpro-12v-cordless-rotary-tool-kit-29-99-fs-with-walmart",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-18T09:40:44Z",
-      "discovered_at": "2026-12-18T13:57:24Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "275b9285c2d6f2b966",
-      "store": "Walmart",
-      "title": "Reebok Men's 3-in-1 Systems Ski Jacket (3 Colors) from $30",
-      "description": "Premier Brands NYC via Walmart has Reebok Men's & Big Men's Systems Ski Jacket, Sizes S-3XL for as low as $29.98 https://www.walmart.com/ip/Reebok...258258775?",
-      "url": "https://slickdeals.net/f/20551932-reebok-men-s-big-men-s-systems-ski-jacket-sizes-s-3xl-29-98",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-18T08:53:36Z",
-      "discovered_at": "2026-12-18T13:57:24Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "ce66337f27bdf090ab",
-      "store": "Walmart",
-      "title": "RMS Viral Mystery Squishy Dumpling Toy (Dot Cake Edition) $4.95",
-      "description": "Walmart has *RMS Viral Mystery Squishy Dumpling Toy* (Dot Cake Edition) for *$4.97*. *Shipping is free* w/ Walmart+ (30-day trial for $1) or on orders of $35+.",
-      "url": "https://slickdeals.net/f/20551737-viral-mystery-squishy-dumpling-dot-cake-edition-toy-for-ages-3-rms-4-97-at-walmart",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-18T08:30:04Z",
-      "discovered_at": "2026-12-18T13:57:24Z",
+      "published_at": "2026-12-19T07:06:47Z",
+      "discovered_at": "2026-12-19T13:44:37Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -97,7 +46,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T15:38:00Z",
-      "discovered_at": "2026-12-18T13:57:24Z",
+      "discovered_at": "2026-12-19T13:44:37Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -114,7 +63,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T13:15:00Z",
-      "discovered_at": "2026-12-18T13:57:24Z",
+      "discovered_at": "2026-12-19T13:44:37Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -131,7 +80,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T13:11:00Z",
-      "discovered_at": "2026-12-18T13:57:24Z",
+      "discovered_at": "2026-12-19T13:44:37Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -148,7 +97,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T12:39:00Z",
-      "discovered_at": "2026-12-18T13:57:24Z",
+      "discovered_at": "2026-12-19T13:44:37Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -165,7 +114,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-15T18:01:00Z",
-      "discovered_at": "2026-12-18T13:57:24Z",
+      "discovered_at": "2026-12-19T13:44:37Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -182,7 +131,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-14T18:54:00Z",
-      "discovered_at": "2026-12-18T13:57:24Z",
+      "discovered_at": "2026-12-19T13:44:37Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -193,26 +142,17 @@
   ],
   "reviewed_deals": [],
   "changes": {
-    "date": "2026-12-18",
-    "checked_at": "2026-12-18T13:57:24Z",
-    "new": 10,
+    "date": "2026-12-19",
+    "checked_at": "2026-12-19T13:44:37Z",
+    "new": 1,
     "changed": 0,
-    "no_longer_in_feed": 5,
-    "total_leads": 10,
+    "no_longer_in_feed": 4,
+    "total_leads": 7,
     "sources_successful": 2,
     "sources_total": 2
   },
   "new_ids": [
-    "68a2b02d3b732af493",
-    "02ceae6b8706fb1e5c",
-    "275b9285c2d6f2b966",
-    "ce66337f27bdf090ab",
-    "8c012dba13e65b07a8",
-    "28c237afdf05e1b4a5",
-    "58d9b0c33eaa9a78e7",
-    "2697075ff5ff63793c",
-    "614d746720a8391a13",
-    "8fede7196ee8468397"
+    "9bb4e396417c642a5e"
   ],
   "updated_ids": [],
   "note": "Ranked deal values are only allowed for manually reviewed deals checked today. Feed leads are not confirmed coupon stacks."
