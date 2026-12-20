@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-19T13:44:37Z",
-  "last_successful_at": "2026-12-19T13:44:37Z",
+  "checked_at": "2026-12-20T13:57:18Z",
+  "last_successful_at": "2026-12-20T13:57:18Z",
   "collector": "RSS discovery; not retailer-account checkout verification",
   "sources": [
     {
@@ -9,27 +9,78 @@
       "name": "The Krazy Coupon Lady RSS",
       "ok": true,
       "offers": 204,
-      "checked_at": "2026-12-19T13:44:37Z"
+      "checked_at": "2026-12-20T13:57:18Z"
     },
     {
       "id": "slickdeals",
       "name": "Slickdeals frontpage RSS",
       "ok": true,
-      "offers": 1,
-      "checked_at": "2026-12-19T13:44:37Z"
+      "offers": 4,
+      "checked_at": "2026-12-20T13:57:18Z"
     }
   ],
   "leads": [
     {
-      "id": "9bb4e396417c642a5e",
-      "store": "Walmart",
-      "title": "Select Walmart Stores: MLB The Show 26 (PS5) $19.95 & More",
-      "description": "Walmart [walmart.com] has *MLB The Show 26* (PS5) for *$19.97*. *Shipping is free* w/ Walmart+ or on orders $35+",
-      "url": "https://slickdeals.net/f/20508645-mlb-the-show-26-ps5-19-97-free-shipping-w-walmart-or-on-35",
+      "id": "65a1d8518c12b98157",
+      "store": "Target",
+      "title": "Pokémon Legends: Z-A (Switch) $30 + Free Pickup",
+      "description": "Free shipping for Red Card Holders, or at $35. Or store pickup where available * Product Link [target.com]",
+      "url": "https://slickdeals.net/f/20562984-pok-mon-legends-z-a-switch-30-free-pickup",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-19T07:06:47Z",
-      "discovered_at": "2026-12-19T13:44:37Z",
+      "published_at": "2026-12-20T13:11:30Z",
+      "discovered_at": "2026-12-20T13:57:18Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "304f1689787ec1d508",
+      "store": "Target",
+      "title": "Hyrule Warriors: Age of Imprisonment (Switch 2) $35",
+      "description": "Free shipping for Red Card holders At Target. or choose store pickup where available. Or free shipping at $35. * Target Link [target.com] https://www.target.com/p/product/-/A-94971840",
+      "url": "https://slickdeals.net/f/20562972-hyrule-warriors-age-of-imprisonment-nintendo-switch-2-34-99-target",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-20T13:08:34Z",
+      "discovered_at": "2026-12-20T13:57:18Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "2ab0bde25742ecace4",
+      "store": "Walmart",
+      "title": "Costway Narrow Bathroom Storage Cabinet (2 Colors, 7\" Wide) from $44.50 + Free S&H",
+      "description": "Costway via Walmart has *Costway Narrow Bathroom Storage Cabinet* (Black) on sale for *$44.49*. *Shipping is free*. Costway via Walmart also has *Costway Narrow Bathroom Storage Cabinet* (White)...",
+      "url": "https://slickdeals.net/f/20561658-costway-7-4-tier-narrow-bathroom-storage-cabinet-w-slide-out-drawers-black-44-49-free-shipping",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-20T11:26:53Z",
+      "discovered_at": "2026-12-20T13:57:18Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "7e5e45106dcf0e5ac8",
+      "store": "Walmart",
+      "title": "Chaps Men's Crewneck Pullover Sweater (Various) $10 + Free S&H on $35+",
+      "description": "Walmart has *Chaps Men's Crewneck Pullover Sweater* (Various) on sale for *$10*. *Shipping is free* w/ Walmart+ (30-day trial for $1) or on orders of $35+.",
+      "url": "https://slickdeals.net/f/20514804-chaps-men-s-crewneck-pullover-sweater-various-10-free-shipping-w-walmart-or-on-35",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-20T09:31:20Z",
+      "discovered_at": "2026-12-20T13:57:18Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -46,7 +97,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T15:38:00Z",
-      "discovered_at": "2026-12-19T13:44:37Z",
+      "discovered_at": "2026-12-20T13:57:18Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -63,7 +114,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T13:15:00Z",
-      "discovered_at": "2026-12-19T13:44:37Z",
+      "discovered_at": "2026-12-20T13:57:18Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -80,7 +131,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T13:11:00Z",
-      "discovered_at": "2026-12-19T13:44:37Z",
+      "discovered_at": "2026-12-20T13:57:18Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -97,7 +148,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T12:39:00Z",
-      "discovered_at": "2026-12-19T13:44:37Z",
+      "discovered_at": "2026-12-20T13:57:18Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -114,7 +165,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-15T18:01:00Z",
-      "discovered_at": "2026-12-19T13:44:37Z",
+      "discovered_at": "2026-12-20T13:57:18Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -131,7 +182,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-14T18:54:00Z",
-      "discovered_at": "2026-12-19T13:44:37Z",
+      "discovered_at": "2026-12-20T13:57:18Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -142,17 +193,20 @@
   ],
   "reviewed_deals": [],
   "changes": {
-    "date": "2026-12-19",
-    "checked_at": "2026-12-19T13:44:37Z",
-    "new": 1,
+    "date": "2026-12-20",
+    "checked_at": "2026-12-20T13:57:18Z",
+    "new": 4,
     "changed": 0,
-    "no_longer_in_feed": 4,
-    "total_leads": 7,
+    "no_longer_in_feed": 1,
+    "total_leads": 10,
     "sources_successful": 2,
     "sources_total": 2
   },
   "new_ids": [
-    "9bb4e396417c642a5e"
+    "65a1d8518c12b98157",
+    "304f1689787ec1d508",
+    "2ab0bde25742ecace4",
+    "7e5e45106dcf0e5ac8"
   ],
   "updated_ids": [],
   "note": "Ranked deal values are only allowed for manually reviewed deals checked today. Feed leads are not confirmed coupon stacks."
