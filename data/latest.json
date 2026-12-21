@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-20T13:57:18Z",
-  "last_successful_at": "2026-12-20T13:57:18Z",
+  "checked_at": "2026-12-21T14:09:26Z",
+  "last_successful_at": "2026-12-21T14:09:26Z",
   "collector": "RSS discovery; not retailer-account checkout verification",
   "sources": [
     {
@@ -9,27 +9,62 @@
       "name": "The Krazy Coupon Lady RSS",
       "ok": true,
       "offers": 204,
-      "checked_at": "2026-12-20T13:57:18Z"
+      "checked_at": "2026-12-21T14:09:26Z"
     },
     {
       "id": "slickdeals",
       "name": "Slickdeals frontpage RSS",
       "ok": true,
-      "offers": 4,
-      "checked_at": "2026-12-20T13:57:18Z"
+      "offers": 9,
+      "checked_at": "2026-12-21T14:09:26Z"
     }
   ],
   "leads": [
     {
-      "id": "65a1d8518c12b98157",
+      "id": "6e724ebd6113be57df",
+      "store": "Dollar General",
+      "title": "Dollar General Stores: Last-Minute Stocking Gift Cards: H&M, Chipotle, Taco Bell 10% Off & More (Valid thru 12/26)",
+      "description": "Beginning 12/20 and going through 12/26, Dollar General will offer 10% off gift cards below available for in store purchase only. * Gamestop * Chipotle * H&M * Taco Bell * Wendy's * Bath &...",
+      "url": "https://slickdeals.net/f/20559654-begins-12-20-dollar-general-10-off-gamestop-chipotle-wendy-s-taco-bell-gift-cards-and-more-in-store",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-21T12:37:05Z",
+      "discovered_at": "2026-12-21T14:09:26Z",
+      "signals": [
+        "10% advertised",
+        "Mentions rewards"
+      ],
+      "priority_score": 45,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "57ad8813681f76e508",
+      "store": "Walgreens",
+      "title": "Walgreens Photo Offer: 3.75\"x5.75\" Custom Bottle Photo Label $1.20 + Free Same-Day Pickup Only",
+      "description": "Walgreens Photo [walgreens.com] is offering *70% off Same-Day Custom Bottle Labels *with promo code *BOTTLE12*. * Regular price: $3.99 each * Apply promo code *BOTTLE12* for 70% off * Final price:...",
+      "url": "https://slickdeals.net/f/20562900-walgreens-photo-offer-3-75-x5-75-custom-bottle-photo-label-1-20-free-same-day-pickup-only",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-21T11:17:58Z",
+      "discovered_at": "2026-12-21T14:09:26Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "dab8ce19c84e4f4a50",
       "store": "Target",
-      "title": "Pokémon Legends: Z-A (Switch) $30 + Free Pickup",
-      "description": "Free shipping for Red Card Holders, or at $35. Or store pickup where available * Product Link [target.com]",
-      "url": "https://slickdeals.net/f/20562984-pok-mon-legends-z-a-switch-30-free-pickup",
+      "title": "Hasbro Gaming The Game of Life: Super Mario Edition Board Game $12.60",
+      "description": "Amazon has *Hasbro Gaming The Game of Life: Super Mario Edition Board Game* for *$12.59*. *Shipping is free* w/ Amazon Prime or orders $35+ . Additionally, Target has *Hasbro Gaming The Game of...",
+      "url": "https://slickdeals.net/f/20564412-hasbro-gaming-the-game-of-life-super-mario-edition-board-game-12-60",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-20T13:11:30Z",
-      "discovered_at": "2026-12-20T13:57:18Z",
+      "published_at": "2026-12-21T09:36:33Z",
+      "discovered_at": "2026-12-21T14:09:26Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -38,15 +73,66 @@
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "304f1689787ec1d508",
+      "id": "06f61ff4026b417726",
+      "store": "Costco",
+      "title": "Costco Members: 5.64-Lbs. Optimum Nutrition Gold Whey Protein (Milk Chocolate) $68 or Less & More + Free S&H",
+      "description": "**Sale is December 21 through Jan 18** $19 off. $65.99 in store and $67.99 online after discount. Available: Extreme Milk Chocolate (5.64 lbs)Vanilla Ice Cream (5.47 lbs) Features: 24G...",
+      "url": "https://slickdeals.net/f/20548413-optimum-nutrition-whey-5-5lbs-65-99-at-costco-67-99-online",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-21T08:35:34Z",
+      "discovered_at": "2026-12-21T14:09:26Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "0dde932d5ac3562e8d",
+      "store": "Walmart",
+      "title": "Women's Ozark Trail Asymmetrical Zip Hooded Rain Jacket in Black (various sizes) $13.90 + Free S&H on $35+",
+      "description": "Walmart [walmart.com] has *Ozark Trail Women's Asymmetrical Zip Hooded Rain Jacket (Black Soot, XS-2X)* on sale for *$13.93*. Shipping is free w/ Walmart+ ($1 trial available [walmart.com]) or on...",
+      "url": "https://slickdeals.net/f/20556171-women-s-ozark-trail-asymmetrical-zip-hooded-rain-jacket-in-black-various-sizes-13-90-free-s-h-on-35",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-21T08:20:00Z",
+      "discovered_at": "2026-12-21T14:09:26Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "aea9d4e824db81bb98",
+      "store": "Walgreens",
+      "title": "25.9oz. Folgers Ground Medium Classic Roast Coffee $8 & More + Free Pickup on Orders $10+",
+      "description": "[list=1][*]Add one of the following Folgers Ground Coffee, on sale for $11.99 to cart * Folgers Ground Medium Classic Roast Coffee, 25.9 oz [walgreens.com] * Folgers Colombian Ground Coffee, 22.6...",
+      "url": "https://slickdeals.net/f/20562855-folgers-ground-medium-classic-roast-coffee-25-9-oz-or-folgers-colombian-ground-coffee-22-6-oz-7-99",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-21T08:12:09Z",
+      "discovered_at": "2026-12-21T14:09:26Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "64bf01254057cdac9b",
       "store": "Target",
-      "title": "Hyrule Warriors: Age of Imprisonment (Switch 2) $35",
-      "description": "Free shipping for Red Card holders At Target. or choose store pickup where available. Or free shipping at $35. * Target Link [target.com] https://www.target.com/p/product/-/A-94971840",
-      "url": "https://slickdeals.net/f/20562972-hyrule-warriors-age-of-imprisonment-nintendo-switch-2-34-99-target",
+      "title": "Monopoly Deal NFL Edition Card Game $3.30",
+      "description": "Amazon [amazon.com] has *Monopoly Deal NFL Edition Card Game* on sale for *$3.29*. Shipping is free w/ Prime or on orders $35+. Target [target.com] has *Monopoly Deal NFL Edition Card Game* on...",
+      "url": "https://slickdeals.net/f/20564841-monopoly-deal-nfl-edition-card-game-3-29-free-shipping-w-prime-or-on-35",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-20T13:08:34Z",
-      "discovered_at": "2026-12-20T13:57:18Z",
+      "published_at": "2026-12-21T06:34:12Z",
+      "discovered_at": "2026-12-21T14:09:26Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -55,15 +141,15 @@
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "2ab0bde25742ecace4",
+      "id": "bccc3752e1cb3147f0",
       "store": "Walmart",
-      "title": "Costway Narrow Bathroom Storage Cabinet (2 Colors, 7\" Wide) from $44.50 + Free S&H",
-      "description": "Costway via Walmart has *Costway Narrow Bathroom Storage Cabinet* (Black) on sale for *$44.49*. *Shipping is free*. Costway via Walmart also has *Costway Narrow Bathroom Storage Cabinet* (White)...",
-      "url": "https://slickdeals.net/f/20561658-costway-7-4-tier-narrow-bathroom-storage-cabinet-w-slide-out-drawers-black-44-49-free-shipping",
+      "title": "Boys' Baseball Hat (Avengers, Spiderman, or Disney Pixar Toy Story) $4 + Free Pickup",
+      "description": "* Spiderman [walmart.com] * Avengers [walmart.com] * Toy Story [walmart.com]",
+      "url": "https://slickdeals.net/f/20560893-boys-baseball-hat-spiderman-avengers-or-toy-story-3-99",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-20T11:26:53Z",
-      "discovered_at": "2026-12-20T13:57:18Z",
+      "published_at": "2026-12-21T06:13:24Z",
+      "discovered_at": "2026-12-21T14:09:26Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -72,15 +158,15 @@
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "7e5e45106dcf0e5ac8",
+      "id": "92e5dbb0a1660ec4a5",
       "store": "Walmart",
-      "title": "Chaps Men's Crewneck Pullover Sweater (Various) $10 + Free S&H on $35+",
-      "description": "Walmart has *Chaps Men's Crewneck Pullover Sweater* (Various) on sale for *$10*. *Shipping is free* w/ Walmart+ (30-day trial for $1) or on orders of $35+.",
-      "url": "https://slickdeals.net/f/20514804-chaps-men-s-crewneck-pullover-sweater-various-10-free-shipping-w-walmart-or-on-35",
+      "title": "20-Pc WORKPRO Steel Spring Clamp Set (15-Pc 3/4\" + 5-Pc 1\") $9",
+      "description": "GREAT STAR USA Direct via Walmart [walmart.com] has *WORKPRO 20-Piece Steel Spring Clamp Set (15pc 3/4\" & 5pc 1\")* on sale for *$8.99*. Shipping is free w/ Walmart+ ($1 trial available [walmart.com])...",
+      "url": "https://slickdeals.net/f/20562564-workpro-20-piece-steel-spring-clamp-set-8-99-free-shipping-w-walmart-or-on-35",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-20T09:31:20Z",
-      "discovered_at": "2026-12-20T13:57:18Z",
+      "published_at": "2026-12-21T06:01:02Z",
+      "discovered_at": "2026-12-21T14:09:26Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -97,7 +183,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T15:38:00Z",
-      "discovered_at": "2026-12-20T13:57:18Z",
+      "discovered_at": "2026-12-21T14:09:26Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -114,7 +200,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T13:15:00Z",
-      "discovered_at": "2026-12-20T13:57:18Z",
+      "discovered_at": "2026-12-21T14:09:26Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -131,7 +217,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T13:11:00Z",
-      "discovered_at": "2026-12-20T13:57:18Z",
+      "discovered_at": "2026-12-21T14:09:26Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -148,7 +234,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T12:39:00Z",
-      "discovered_at": "2026-12-20T13:57:18Z",
+      "discovered_at": "2026-12-21T14:09:26Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -165,7 +251,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-15T18:01:00Z",
-      "discovered_at": "2026-12-20T13:57:18Z",
+      "discovered_at": "2026-12-21T14:09:26Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -182,7 +268,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-14T18:54:00Z",
-      "discovered_at": "2026-12-20T13:57:18Z",
+      "discovered_at": "2026-12-21T14:09:26Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -193,20 +279,25 @@
   ],
   "reviewed_deals": [],
   "changes": {
-    "date": "2026-12-20",
-    "checked_at": "2026-12-20T13:57:18Z",
-    "new": 4,
+    "date": "2026-12-21",
+    "checked_at": "2026-12-21T14:09:26Z",
+    "new": 9,
     "changed": 0,
-    "no_longer_in_feed": 1,
-    "total_leads": 10,
+    "no_longer_in_feed": 4,
+    "total_leads": 15,
     "sources_successful": 2,
     "sources_total": 2
   },
   "new_ids": [
-    "65a1d8518c12b98157",
-    "304f1689787ec1d508",
-    "2ab0bde25742ecace4",
-    "7e5e45106dcf0e5ac8"
+    "6e724ebd6113be57df",
+    "57ad8813681f76e508",
+    "dab8ce19c84e4f4a50",
+    "06f61ff4026b417726",
+    "0dde932d5ac3562e8d",
+    "aea9d4e824db81bb98",
+    "64bf01254057cdac9b",
+    "bccc3752e1cb3147f0",
+    "92e5dbb0a1660ec4a5"
   ],
   "updated_ids": [],
   "note": "Ranked deal values are only allowed for manually reviewed deals checked today. Feed leads are not confirmed coupon stacks."
