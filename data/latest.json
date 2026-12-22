@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-21T14:09:26Z",
-  "last_successful_at": "2026-12-21T14:09:26Z",
+  "checked_at": "2026-12-22T14:06:48Z",
+  "last_successful_at": "2026-12-22T14:06:48Z",
   "collector": "RSS discovery; not retailer-account checkout verification",
   "sources": [
     {
@@ -9,79 +9,27 @@
       "name": "The Krazy Coupon Lady RSS",
       "ok": true,
       "offers": 204,
-      "checked_at": "2026-12-21T14:09:26Z"
+      "checked_at": "2026-12-22T14:06:48Z"
     },
     {
       "id": "slickdeals",
       "name": "Slickdeals frontpage RSS",
       "ok": true,
-      "offers": 9,
-      "checked_at": "2026-12-21T14:09:26Z"
+      "offers": 2,
+      "checked_at": "2026-12-22T14:06:48Z"
     }
   ],
   "leads": [
     {
-      "id": "6e724ebd6113be57df",
-      "store": "Dollar General",
-      "title": "Dollar General Stores: Last-Minute Stocking Gift Cards: H&M, Chipotle, Taco Bell 10% Off & More (Valid thru 12/26)",
-      "description": "Beginning 12/20 and going through 12/26, Dollar General will offer 10% off gift cards below available for in store purchase only. * Gamestop * Chipotle * H&M * Taco Bell * Wendy's * Bath &...",
-      "url": "https://slickdeals.net/f/20559654-begins-12-20-dollar-general-10-off-gamestop-chipotle-wendy-s-taco-bell-gift-cards-and-more-in-store",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-21T12:37:05Z",
-      "discovered_at": "2026-12-21T14:09:26Z",
-      "signals": [
-        "10% advertised",
-        "Mentions rewards"
-      ],
-      "priority_score": 45,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "57ad8813681f76e508",
-      "store": "Walgreens",
-      "title": "Walgreens Photo Offer: 3.75\"x5.75\" Custom Bottle Photo Label $1.20 + Free Same-Day Pickup Only",
-      "description": "Walgreens Photo [walgreens.com] is offering *70% off Same-Day Custom Bottle Labels *with promo code *BOTTLE12*. * Regular price: $3.99 each * Apply promo code *BOTTLE12* for 70% off * Final price:...",
-      "url": "https://slickdeals.net/f/20562900-walgreens-photo-offer-3-75-x5-75-custom-bottle-photo-label-1-20-free-same-day-pickup-only",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-21T11:17:58Z",
-      "discovered_at": "2026-12-21T14:09:26Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "dab8ce19c84e4f4a50",
-      "store": "Target",
-      "title": "Hasbro Gaming The Game of Life: Super Mario Edition Board Game $12.60",
-      "description": "Amazon has *Hasbro Gaming The Game of Life: Super Mario Edition Board Game* for *$12.59*. *Shipping is free* w/ Amazon Prime or orders $35+ . Additionally, Target has *Hasbro Gaming The Game of...",
-      "url": "https://slickdeals.net/f/20564412-hasbro-gaming-the-game-of-life-super-mario-edition-board-game-12-60",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-21T09:36:33Z",
-      "discovered_at": "2026-12-21T14:09:26Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "06f61ff4026b417726",
+      "id": "d2e57cdabe6fa4406a",
       "store": "Costco",
-      "title": "Costco Members: 5.64-Lbs. Optimum Nutrition Gold Whey Protein (Milk Chocolate) $68 or Less & More + Free S&H",
-      "description": "**Sale is December 21 through Jan 18** $19 off. $65.99 in store and $67.99 online after discount. Available: Extreme Milk Chocolate (5.64 lbs)Vanilla Ice Cream (5.47 lbs) Features: 24G...",
-      "url": "https://slickdeals.net/f/20548413-optimum-nutrition-whey-5-5lbs-65-99-at-costco-67-99-online",
+      "title": "Costco Members: Bose QuietComfort SC Noise-Cancelling Headphones (2nd Gen) $180 + Free S&H",
+      "description": "Costco has* Bose QuietComfort SC (2nd Gen) for $180.00 + Free Shipping* https://www.costco.com/p/-/bose-q...4201038052",
+      "url": "https://slickdeals.net/f/20568147-costco-members-bose-quietcomfort-sc-2nd-gen-180-00-free-shipping",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-21T08:35:34Z",
-      "discovered_at": "2026-12-21T14:09:26Z",
+      "published_at": "2026-12-22T06:41:19Z",
+      "discovered_at": "2026-12-22T14:06:48Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -90,83 +38,15 @@
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "0dde932d5ac3562e8d",
+      "id": "f3ca2c87a7c525e0d0",
       "store": "Walmart",
-      "title": "Women's Ozark Trail Asymmetrical Zip Hooded Rain Jacket in Black (various sizes) $13.90 + Free S&H on $35+",
-      "description": "Walmart [walmart.com] has *Ozark Trail Women's Asymmetrical Zip Hooded Rain Jacket (Black Soot, XS-2X)* on sale for *$13.93*. Shipping is free w/ Walmart+ ($1 trial available [walmart.com]) or on...",
-      "url": "https://slickdeals.net/f/20556171-women-s-ozark-trail-asymmetrical-zip-hooded-rain-jacket-in-black-various-sizes-13-90-free-s-h-on-35",
+      "title": "3-Pk Zhu Zhu Pets Aquarium Motorized Sea Creature Toys (Orca, Butterfly Fish & Narwhal) $5.10",
+      "description": "Walmart has *3-Pack Zhu Zhu Pets Aquarium Motorized Sea Creature Toys* (Orca, Butterfly Fish & Narwhal) on sale for *$5.08*. *Shipping is free* with Walmart+ (30-day trial for $1) or on orders of...",
+      "url": "https://slickdeals.net/f/20568963-zhu-zhu-pets-aquarium-3-pack-motorized-sea-creatures-orca-butterfly-fish-narwhal-5-08-free-shipping-w-walmart-or-on-35",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-21T08:20:00Z",
-      "discovered_at": "2026-12-21T14:09:26Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "aea9d4e824db81bb98",
-      "store": "Walgreens",
-      "title": "25.9oz. Folgers Ground Medium Classic Roast Coffee $8 & More + Free Pickup on Orders $10+",
-      "description": "[list=1][*]Add one of the following Folgers Ground Coffee, on sale for $11.99 to cart * Folgers Ground Medium Classic Roast Coffee, 25.9 oz [walgreens.com] * Folgers Colombian Ground Coffee, 22.6...",
-      "url": "https://slickdeals.net/f/20562855-folgers-ground-medium-classic-roast-coffee-25-9-oz-or-folgers-colombian-ground-coffee-22-6-oz-7-99",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-21T08:12:09Z",
-      "discovered_at": "2026-12-21T14:09:26Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "64bf01254057cdac9b",
-      "store": "Target",
-      "title": "Monopoly Deal NFL Edition Card Game $3.30",
-      "description": "Amazon [amazon.com] has *Monopoly Deal NFL Edition Card Game* on sale for *$3.29*. Shipping is free w/ Prime or on orders $35+. Target [target.com] has *Monopoly Deal NFL Edition Card Game* on...",
-      "url": "https://slickdeals.net/f/20564841-monopoly-deal-nfl-edition-card-game-3-29-free-shipping-w-prime-or-on-35",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-21T06:34:12Z",
-      "discovered_at": "2026-12-21T14:09:26Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "bccc3752e1cb3147f0",
-      "store": "Walmart",
-      "title": "Boys' Baseball Hat (Avengers, Spiderman, or Disney Pixar Toy Story) $4 + Free Pickup",
-      "description": "* Spiderman [walmart.com] * Avengers [walmart.com] * Toy Story [walmart.com]",
-      "url": "https://slickdeals.net/f/20560893-boys-baseball-hat-spiderman-avengers-or-toy-story-3-99",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-21T06:13:24Z",
-      "discovered_at": "2026-12-21T14:09:26Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "92e5dbb0a1660ec4a5",
-      "store": "Walmart",
-      "title": "20-Pc WORKPRO Steel Spring Clamp Set (15-Pc 3/4\" + 5-Pc 1\") $9",
-      "description": "GREAT STAR USA Direct via Walmart [walmart.com] has *WORKPRO 20-Piece Steel Spring Clamp Set (15pc 3/4\" & 5pc 1\")* on sale for *$8.99*. Shipping is free w/ Walmart+ ($1 trial available [walmart.com])...",
-      "url": "https://slickdeals.net/f/20562564-workpro-20-piece-steel-spring-clamp-set-8-99-free-shipping-w-walmart-or-on-35",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-21T06:01:02Z",
-      "discovered_at": "2026-12-21T14:09:26Z",
+      "published_at": "2026-12-22T05:51:03Z",
+      "discovered_at": "2026-12-22T14:06:48Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -183,7 +63,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T15:38:00Z",
-      "discovered_at": "2026-12-21T14:09:26Z",
+      "discovered_at": "2026-12-22T14:06:48Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -200,7 +80,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T13:15:00Z",
-      "discovered_at": "2026-12-21T14:09:26Z",
+      "discovered_at": "2026-12-22T14:06:48Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -217,7 +97,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T13:11:00Z",
-      "discovered_at": "2026-12-21T14:09:26Z",
+      "discovered_at": "2026-12-22T14:06:48Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -234,7 +114,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T12:39:00Z",
-      "discovered_at": "2026-12-21T14:09:26Z",
+      "discovered_at": "2026-12-22T14:06:48Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -251,7 +131,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-15T18:01:00Z",
-      "discovered_at": "2026-12-21T14:09:26Z",
+      "discovered_at": "2026-12-22T14:06:48Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -268,7 +148,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-14T18:54:00Z",
-      "discovered_at": "2026-12-21T14:09:26Z",
+      "discovered_at": "2026-12-22T14:06:48Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -279,25 +159,18 @@
   ],
   "reviewed_deals": [],
   "changes": {
-    "date": "2026-12-21",
-    "checked_at": "2026-12-21T14:09:26Z",
-    "new": 9,
+    "date": "2026-12-22",
+    "checked_at": "2026-12-22T14:06:48Z",
+    "new": 2,
     "changed": 0,
-    "no_longer_in_feed": 4,
-    "total_leads": 15,
+    "no_longer_in_feed": 9,
+    "total_leads": 8,
     "sources_successful": 2,
     "sources_total": 2
   },
   "new_ids": [
-    "6e724ebd6113be57df",
-    "57ad8813681f76e508",
-    "dab8ce19c84e4f4a50",
-    "06f61ff4026b417726",
-    "0dde932d5ac3562e8d",
-    "aea9d4e824db81bb98",
-    "64bf01254057cdac9b",
-    "bccc3752e1cb3147f0",
-    "92e5dbb0a1660ec4a5"
+    "d2e57cdabe6fa4406a",
+    "f3ca2c87a7c525e0d0"
   ],
   "updated_ids": [],
   "note": "Ranked deal values are only allowed for manually reviewed deals checked today. Feed leads are not confirmed coupon stacks."
