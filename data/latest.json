@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-22T14:06:48Z",
-  "last_successful_at": "2026-12-22T14:06:48Z",
+  "checked_at": "2026-12-23T14:04:49Z",
+  "last_successful_at": "2026-12-23T14:04:49Z",
   "collector": "RSS discovery; not retailer-account checkout verification",
   "sources": [
     {
@@ -9,48 +9,50 @@
       "name": "The Krazy Coupon Lady RSS",
       "ok": true,
       "offers": 204,
-      "checked_at": "2026-12-22T14:06:48Z"
+      "checked_at": "2026-12-23T14:04:49Z"
     },
     {
       "id": "slickdeals",
       "name": "Slickdeals frontpage RSS",
       "ok": true,
-      "offers": 2,
-      "checked_at": "2026-12-22T14:06:48Z"
+      "offers": 3,
+      "checked_at": "2026-12-23T14:04:49Z"
     }
   ],
   "leads": [
     {
-      "id": "d2e57cdabe6fa4406a",
-      "store": "Costco",
-      "title": "Costco Members: Bose QuietComfort SC Noise-Cancelling Headphones (2nd Gen) $180 + Free S&H",
-      "description": "Costco has* Bose QuietComfort SC (2nd Gen) for $180.00 + Free Shipping* https://www.costco.com/p/-/bose-q...4201038052",
-      "url": "https://slickdeals.net/f/20568147-costco-members-bose-quietcomfort-sc-2nd-gen-180-00-free-shipping",
+      "id": "464887b08ee458f9d9",
+      "store": "Walmart",
+      "title": "216-Pc LEGO City Fries Food Truck Toy Building Set + $6 Walmart Cash $15.95 + Free Pickup",
+      "description": "LEGO City Fries Food Truck building set (60488), 216 pieces, Ages 5+ $16 ... and clip to receive $6 Walmart Cash https://www.walmart.com/ip/LEGO-C...7096152409",
+      "url": "https://slickdeals.net/f/20576217-6-wm-cash-lego-city-fries-food-truck-60488-216-pcs-15-95-walmart",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-22T06:41:19Z",
-      "discovered_at": "2026-12-22T14:06:48Z",
+      "published_at": "2026-12-23T06:24:03Z",
+      "discovered_at": "2026-12-23T14:04:49Z",
       "signals": [
-        "Price/reward amount mentioned"
+        "Price/reward amount mentioned",
+        "Mentions rewards"
       ],
-      "priority_score": 8,
+      "priority_score": 43,
       "stage": "research_lead",
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "f3ca2c87a7c525e0d0",
+      "id": "1e1710ab9aae6c7d7b",
       "store": "Walmart",
-      "title": "3-Pk Zhu Zhu Pets Aquarium Motorized Sea Creature Toys (Orca, Butterfly Fish & Narwhal) $5.10",
-      "description": "Walmart has *3-Pack Zhu Zhu Pets Aquarium Motorized Sea Creature Toys* (Orca, Butterfly Fish & Narwhal) on sale for *$5.08*. *Shipping is free* with Walmart+ (30-day trial for $1) or on orders of...",
-      "url": "https://slickdeals.net/f/20568963-zhu-zhu-pets-aquarium-3-pack-motorized-sea-creatures-orca-butterfly-fish-narwhal-5-08-free-shipping-w-walmart-or-on-35",
+      "title": "4-Ct 7.5-8-oz Lay's Potato Chips (various) + $2 Walmart Cash $10 + Free Pickup",
+      "description": "Buy 4 select Lay's Potato Chips [walmart.com] on sale for $2.50 each and get $2 Walmart Cash. Sign in to your Walmart account to see/clip Walmart Cash offer",
+      "url": "https://slickdeals.net/f/20575524-lay-s-potato-chips-7-5-8oz-various-4-for-10-2-walmart-cash",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-22T05:51:03Z",
-      "discovered_at": "2026-12-22T14:06:48Z",
+      "published_at": "2026-12-23T05:32:59Z",
+      "discovered_at": "2026-12-23T14:04:49Z",
       "signals": [
-        "Price/reward amount mentioned"
+        "Price/reward amount mentioned",
+        "Mentions rewards"
       ],
-      "priority_score": 8,
+      "priority_score": 43,
       "stage": "research_lead",
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
@@ -63,7 +65,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T15:38:00Z",
-      "discovered_at": "2026-12-22T14:06:48Z",
+      "discovered_at": "2026-12-23T14:04:49Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -80,7 +82,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T13:15:00Z",
-      "discovered_at": "2026-12-22T14:06:48Z",
+      "discovered_at": "2026-12-23T14:04:49Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -97,7 +99,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T13:11:00Z",
-      "discovered_at": "2026-12-22T14:06:48Z",
+      "discovered_at": "2026-12-23T14:04:49Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -114,7 +116,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T12:39:00Z",
-      "discovered_at": "2026-12-22T14:06:48Z",
+      "discovered_at": "2026-12-23T14:04:49Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -131,7 +133,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-15T18:01:00Z",
-      "discovered_at": "2026-12-22T14:06:48Z",
+      "discovered_at": "2026-12-23T14:04:49Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -148,29 +150,45 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-14T18:54:00Z",
-      "discovered_at": "2026-12-22T14:06:48Z",
+      "discovered_at": "2026-12-23T14:04:49Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
       "priority_score": 8,
       "stage": "research_lead",
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "00785cab3b1120bcee",
+      "store": "Walgreens",
+      "title": "Walgreens Photo: 8\" x 10\" Photo Print (Glossy or Matte) Free + Free Pickup",
+      "description": "Code: DECPRINT *DOES NOT START UNTIL WEDNESDAY 12/23* Must use code DECPRINT to receive 1 Free 8x10 Enlargement (approximate retail value $4.49) through a logged in registered...",
+      "url": "https://slickdeals.net/f/20562489-walgreens-photo-12-23-12-25-free-8x10-print",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-23T08:18:07Z",
+      "discovered_at": "2026-12-23T14:04:49Z",
+      "signals": [],
+      "priority_score": 0,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     }
   ],
   "reviewed_deals": [],
   "changes": {
-    "date": "2026-12-22",
-    "checked_at": "2026-12-22T14:06:48Z",
-    "new": 2,
+    "date": "2026-12-23",
+    "checked_at": "2026-12-23T14:04:49Z",
+    "new": 3,
     "changed": 0,
-    "no_longer_in_feed": 9,
-    "total_leads": 8,
+    "no_longer_in_feed": 2,
+    "total_leads": 9,
     "sources_successful": 2,
     "sources_total": 2
   },
   "new_ids": [
-    "d2e57cdabe6fa4406a",
-    "f3ca2c87a7c525e0d0"
+    "464887b08ee458f9d9",
+    "1e1710ab9aae6c7d7b",
+    "00785cab3b1120bcee"
   ],
   "updated_ids": [],
   "note": "Ranked deal values are only allowed for manually reviewed deals checked today. Feed leads are not confirmed coupon stacks."
