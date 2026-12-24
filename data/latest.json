@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-23T14:04:49Z",
-  "last_successful_at": "2026-12-23T14:04:49Z",
+  "checked_at": "2026-12-24T19:30:06Z",
+  "last_successful_at": "2026-12-24T19:30:06Z",
   "collector": "RSS discovery; not retailer-account checkout verification",
   "sources": [
     {
@@ -9,50 +9,48 @@
       "name": "The Krazy Coupon Lady RSS",
       "ok": true,
       "offers": 204,
-      "checked_at": "2026-12-23T14:04:49Z"
+      "checked_at": "2026-12-24T19:30:06Z"
     },
     {
       "id": "slickdeals",
       "name": "Slickdeals frontpage RSS",
       "ok": true,
-      "offers": 3,
-      "checked_at": "2026-12-23T14:04:49Z"
+      "offers": 2,
+      "checked_at": "2026-12-24T19:30:06Z"
     }
   ],
   "leads": [
     {
-      "id": "464887b08ee458f9d9",
+      "id": "7a47d0fdbc10efc9c5",
       "store": "Walmart",
-      "title": "216-Pc LEGO City Fries Food Truck Toy Building Set + $6 Walmart Cash $15.95 + Free Pickup",
-      "description": "LEGO City Fries Food Truck building set (60488), 216 pieces, Ages 5+ $16 ... and clip to receive $6 Walmart Cash https://www.walmart.com/ip/LEGO-C...7096152409",
-      "url": "https://slickdeals.net/f/20576217-6-wm-cash-lego-city-fries-food-truck-60488-216-pcs-15-95-walmart",
+      "title": "27\" LG UltraGear G4 144Hz (155Hz O/C) FHD IPS Gaming Monitor $89 + Free S&H",
+      "description": "https://www.walmart.com/ip/LG-27-...om=/search",
+      "url": "https://slickdeals.net/f/20535468-89-lg-27-ips-gaming-monitor-fhd-155hz-1ms-g-sync-freesync",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-23T06:24:03Z",
-      "discovered_at": "2026-12-23T14:04:49Z",
+      "published_at": "2026-12-24T18:08:51Z",
+      "discovered_at": "2026-12-24T19:30:06Z",
       "signals": [
-        "Price/reward amount mentioned",
-        "Mentions rewards"
+        "Price/reward amount mentioned"
       ],
-      "priority_score": 43,
+      "priority_score": 8,
       "stage": "research_lead",
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "1e1710ab9aae6c7d7b",
+      "id": "fa2c3885ade1b9e486",
       "store": "Walmart",
-      "title": "4-Ct 7.5-8-oz Lay's Potato Chips (various) + $2 Walmart Cash $10 + Free Pickup",
-      "description": "Buy 4 select Lay's Potato Chips [walmart.com] on sale for $2.50 each and get $2 Walmart Cash. Sign in to your Walmart account to see/clip Walmart Cash offer",
-      "url": "https://slickdeals.net/f/20575524-lay-s-potato-chips-7-5-8oz-various-4-for-10-2-walmart-cash",
+      "title": "6-Pk Reebok Women's Low Cut Sock Packs (Various) $6 & More",
+      "description": "*Reebok Women's Dynamic Lightweight Low Cut Socks, 6-Pack $6* Grey https://www.walmart.com/ip/Reebok...8781767034 Black https://www.walmart.com/ip/Reebok...8824456983 White...",
+      "url": "https://slickdeals.net/f/20571111-walmart-clearance-reebok-women-s-sock-packs-as-low-as-70-cents-per-sock",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-23T05:32:59Z",
-      "discovered_at": "2026-12-23T14:04:49Z",
+      "published_at": "2026-12-24T17:02:13Z",
+      "discovered_at": "2026-12-24T19:30:06Z",
       "signals": [
-        "Price/reward amount mentioned",
-        "Mentions rewards"
+        "Price/reward amount mentioned"
       ],
-      "priority_score": 43,
+      "priority_score": 8,
       "stage": "research_lead",
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
@@ -65,7 +63,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T15:38:00Z",
-      "discovered_at": "2026-12-23T14:04:49Z",
+      "discovered_at": "2026-12-24T19:30:06Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -82,7 +80,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T13:15:00Z",
-      "discovered_at": "2026-12-23T14:04:49Z",
+      "discovered_at": "2026-12-24T19:30:06Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -99,7 +97,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T13:11:00Z",
-      "discovered_at": "2026-12-23T14:04:49Z",
+      "discovered_at": "2026-12-24T19:30:06Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -116,7 +114,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T12:39:00Z",
-      "discovered_at": "2026-12-23T14:04:49Z",
+      "discovered_at": "2026-12-24T19:30:06Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -133,7 +131,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-15T18:01:00Z",
-      "discovered_at": "2026-12-23T14:04:49Z",
+      "discovered_at": "2026-12-24T19:30:06Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -150,45 +148,29 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-14T18:54:00Z",
-      "discovered_at": "2026-12-23T14:04:49Z",
+      "discovered_at": "2026-12-24T19:30:06Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
       "priority_score": 8,
       "stage": "research_lead",
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "00785cab3b1120bcee",
-      "store": "Walgreens",
-      "title": "Walgreens Photo: 8\" x 10\" Photo Print (Glossy or Matte) Free + Free Pickup",
-      "description": "Code: DECPRINT *DOES NOT START UNTIL WEDNESDAY 12/23* Must use code DECPRINT to receive 1 Free 8x10 Enlargement (approximate retail value $4.49) through a logged in registered...",
-      "url": "https://slickdeals.net/f/20562489-walgreens-photo-12-23-12-25-free-8x10-print",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-23T08:18:07Z",
-      "discovered_at": "2026-12-23T14:04:49Z",
-      "signals": [],
-      "priority_score": 0,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     }
   ],
   "reviewed_deals": [],
   "changes": {
-    "date": "2026-12-23",
-    "checked_at": "2026-12-23T14:04:49Z",
-    "new": 3,
+    "date": "2026-12-24",
+    "checked_at": "2026-12-24T19:30:06Z",
+    "new": 2,
     "changed": 0,
-    "no_longer_in_feed": 2,
-    "total_leads": 9,
+    "no_longer_in_feed": 3,
+    "total_leads": 8,
     "sources_successful": 2,
     "sources_total": 2
   },
   "new_ids": [
-    "464887b08ee458f9d9",
-    "1e1710ab9aae6c7d7b",
-    "00785cab3b1120bcee"
+    "7a47d0fdbc10efc9c5",
+    "fa2c3885ade1b9e486"
   ],
   "updated_ids": [],
   "note": "Ranked deal values are only allowed for manually reviewed deals checked today. Feed leads are not confirmed coupon stacks."
