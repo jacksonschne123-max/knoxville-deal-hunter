@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-24T19:30:06Z",
-  "last_successful_at": "2026-12-24T19:30:06Z",
+  "checked_at": "2026-12-25T19:17:11Z",
+  "last_successful_at": "2026-12-25T19:17:11Z",
   "collector": "RSS discovery; not retailer-account checkout verification",
   "sources": [
     {
@@ -9,27 +9,27 @@
       "name": "The Krazy Coupon Lady RSS",
       "ok": true,
       "offers": 204,
-      "checked_at": "2026-12-24T19:30:06Z"
+      "checked_at": "2026-12-25T19:17:11Z"
     },
     {
       "id": "slickdeals",
       "name": "Slickdeals frontpage RSS",
       "ok": true,
-      "offers": 2,
-      "checked_at": "2026-12-24T19:30:06Z"
+      "offers": 5,
+      "checked_at": "2026-12-25T19:17:11Z"
     }
   ],
   "leads": [
     {
-      "id": "7a47d0fdbc10efc9c5",
-      "store": "Walmart",
-      "title": "27\" LG UltraGear G4 144Hz (155Hz O/C) FHD IPS Gaming Monitor $89 + Free S&H",
-      "description": "https://www.walmart.com/ip/LG-27-...om=/search",
-      "url": "https://slickdeals.net/f/20535468-89-lg-27-ips-gaming-monitor-fhd-155hz-1ms-g-sync-freesync",
+      "id": "bf1f43ac84d452adea",
+      "store": "Costco",
+      "title": "Costco Members: 10-Pc. Tramontina Stainless Steel Mixing Bowl Set $27 + Free S&H",
+      "description": "https://www.costco.com/p/-/tramon...4000449523 $7 OFF $7 manufacturer's savings is valid 12/25/26. While supplies last. Limit 5 per member. Stainless Steel Construction Non-Slip Silicone...",
+      "url": "https://slickdeals.net/f/20587185-tramontina-10-piece-stainless-steel-mixing-bowl-set-26-99-free-shipping-costco-com",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-24T18:08:51Z",
-      "discovered_at": "2026-12-24T19:30:06Z",
+      "published_at": "2026-12-25T16:10:59Z",
+      "discovered_at": "2026-12-25T19:17:11Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -38,15 +38,66 @@
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "fa2c3885ade1b9e486",
-      "store": "Walmart",
-      "title": "6-Pk Reebok Women's Low Cut Sock Packs (Various) $6 & More",
-      "description": "*Reebok Women's Dynamic Lightweight Low Cut Socks, 6-Pack $6* Grey https://www.walmart.com/ip/Reebok...8781767034 Black https://www.walmart.com/ip/Reebok...8824456983 White...",
-      "url": "https://slickdeals.net/f/20571111-walmart-clearance-reebok-women-s-sock-packs-as-low-as-70-cents-per-sock",
+      "id": "1f8b5c0308897c620f",
+      "store": "Target",
+      "title": "Clive Barker's Hellraiser: Revival (PS5 or Xbox X) $30",
+      "description": "https://www.amazon.com/dp/B0H78C37LG?lv=sh Target below https://www.target.com/p/clive-ba...871?clkid=",
+      "url": "https://slickdeals.net/f/20583210-30-amazon-clive-barker-s-hellraiser-revival-ps5-or-xbox-x-or-target-xbox-x",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-24T17:02:13Z",
-      "discovered_at": "2026-12-24T19:30:06Z",
+      "published_at": "2026-12-25T15:27:18Z",
+      "discovered_at": "2026-12-25T19:17:11Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "360313df90b7055030",
+      "store": "Costco",
+      "title": "Costco Members: 3-Pc Pyrex Durable Tempered Glass Measuring Cup Set $14 + Free S&H",
+      "description": "https://www.costco.com/p/-/pyrex-.../100844444 $6 OFF $6 manufacturer's savings is valid 12/25/26. While supplies last. Limit 5 per member. Durable, Premium Tempered Glass Easy-to-Read...",
+      "url": "https://slickdeals.net/f/20587167-pyrex-3-piece-measuring-cup-set-13-99-free-shipping-costco-com",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-25T15:26:53Z",
+      "discovered_at": "2026-12-25T19:17:11Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "ff7810abe4a221e1bb",
+      "store": "Walmart",
+      "title": "30-Oz Stanley Quencher H2.0 FlowState Tumbler (Twilight or Vivid Violet) $20",
+      "description": "Walmart has *30-Oz Stanley Quencher H2.0 FlowState Tumbler* (Twilight or Vivid Violet) on sale for *$19.99*. *Shipping is free* w/ Walmart+ (30-day trial for $1) or on orders of $35+.",
+      "url": "https://slickdeals.net/f/20586270-30-oz-stanley-quencher-h2-0-flowstate-tumbler-twilight-or-vivid-violet-19-99-free-shipping-w-walmart-or-on-35",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-25T15:11:00Z",
+      "discovered_at": "2026-12-25T19:17:11Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "1fefbf8bf1cc2ed09b",
+      "store": "Costco",
+      "title": "Costco Members: First Alert Rechargeable Heavy Duty Fire Extinguisher (3-A:40-BC) $30 + Free S&H",
+      "description": "https://www.costco.com/p/-/first-...4000112513 $10 OFF $10 manufacturer's savings is valid 12/21/26 through 1/18/27. While supplies last. Limit 10 per member. Home / Commercial Use UL Rated...",
+      "url": "https://slickdeals.net/f/20587125-first-alert-rechargeable-heavy-duty-fire-extinguisher-ul-rated-3-a-40-bc-29-99-free-shipping-costco-com",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-25T14:52:11Z",
+      "discovered_at": "2026-12-25T19:17:11Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -63,7 +114,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T15:38:00Z",
-      "discovered_at": "2026-12-24T19:30:06Z",
+      "discovered_at": "2026-12-25T19:17:11Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -80,7 +131,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T13:15:00Z",
-      "discovered_at": "2026-12-24T19:30:06Z",
+      "discovered_at": "2026-12-25T19:17:11Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -97,7 +148,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T13:11:00Z",
-      "discovered_at": "2026-12-24T19:30:06Z",
+      "discovered_at": "2026-12-25T19:17:11Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -114,7 +165,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T12:39:00Z",
-      "discovered_at": "2026-12-24T19:30:06Z",
+      "discovered_at": "2026-12-25T19:17:11Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -131,7 +182,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-15T18:01:00Z",
-      "discovered_at": "2026-12-24T19:30:06Z",
+      "discovered_at": "2026-12-25T19:17:11Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -148,7 +199,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-14T18:54:00Z",
-      "discovered_at": "2026-12-24T19:30:06Z",
+      "discovered_at": "2026-12-25T19:17:11Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -159,18 +210,21 @@
   ],
   "reviewed_deals": [],
   "changes": {
-    "date": "2026-12-24",
-    "checked_at": "2026-12-24T19:30:06Z",
-    "new": 2,
+    "date": "2026-12-25",
+    "checked_at": "2026-12-25T19:17:11Z",
+    "new": 5,
     "changed": 0,
-    "no_longer_in_feed": 3,
-    "total_leads": 8,
+    "no_longer_in_feed": 2,
+    "total_leads": 11,
     "sources_successful": 2,
     "sources_total": 2
   },
   "new_ids": [
-    "7a47d0fdbc10efc9c5",
-    "fa2c3885ade1b9e486"
+    "bf1f43ac84d452adea",
+    "1f8b5c0308897c620f",
+    "360313df90b7055030",
+    "ff7810abe4a221e1bb",
+    "1fefbf8bf1cc2ed09b"
   ],
   "updated_ids": [],
   "note": "Ranked deal values are only allowed for manually reviewed deals checked today. Feed leads are not confirmed coupon stacks."
