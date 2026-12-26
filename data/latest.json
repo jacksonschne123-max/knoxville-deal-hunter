@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-25T19:17:11Z",
-  "last_successful_at": "2026-12-25T19:17:11Z",
+  "checked_at": "2026-12-26T18:01:54Z",
+  "last_successful_at": "2026-12-26T18:01:54Z",
   "collector": "RSS discovery; not retailer-account checkout verification",
   "sources": [
     {
@@ -9,78 +9,27 @@
       "name": "The Krazy Coupon Lady RSS",
       "ok": true,
       "offers": 204,
-      "checked_at": "2026-12-25T19:17:11Z"
+      "checked_at": "2026-12-26T18:01:54Z"
     },
     {
       "id": "slickdeals",
       "name": "Slickdeals frontpage RSS",
       "ok": true,
-      "offers": 5,
-      "checked_at": "2026-12-25T19:17:11Z"
+      "offers": 3,
+      "checked_at": "2026-12-26T18:01:54Z"
     }
   ],
   "leads": [
     {
-      "id": "bf1f43ac84d452adea",
-      "store": "Costco",
-      "title": "Costco Members: 10-Pc. Tramontina Stainless Steel Mixing Bowl Set $27 + Free S&H",
-      "description": "https://www.costco.com/p/-/tramon...4000449523 $7 OFF $7 manufacturer's savings is valid 12/25/26. While supplies last. Limit 5 per member. Stainless Steel Construction Non-Slip Silicone...",
-      "url": "https://slickdeals.net/f/20587185-tramontina-10-piece-stainless-steel-mixing-bowl-set-26-99-free-shipping-costco-com",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-25T16:10:59Z",
-      "discovered_at": "2026-12-25T19:17:11Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "1f8b5c0308897c620f",
-      "store": "Target",
-      "title": "Clive Barker's Hellraiser: Revival (PS5 or Xbox X) $30",
-      "description": "https://www.amazon.com/dp/B0H78C37LG?lv=sh Target below https://www.target.com/p/clive-ba...871?clkid=",
-      "url": "https://slickdeals.net/f/20583210-30-amazon-clive-barker-s-hellraiser-revival-ps5-or-xbox-x-or-target-xbox-x",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-25T15:27:18Z",
-      "discovered_at": "2026-12-25T19:17:11Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "360313df90b7055030",
-      "store": "Costco",
-      "title": "Costco Members: 3-Pc Pyrex Durable Tempered Glass Measuring Cup Set $14 + Free S&H",
-      "description": "https://www.costco.com/p/-/pyrex-.../100844444 $6 OFF $6 manufacturer's savings is valid 12/25/26. While supplies last. Limit 5 per member. Durable, Premium Tempered Glass Easy-to-Read...",
-      "url": "https://slickdeals.net/f/20587167-pyrex-3-piece-measuring-cup-set-13-99-free-shipping-costco-com",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-25T15:26:53Z",
-      "discovered_at": "2026-12-25T19:17:11Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "ff7810abe4a221e1bb",
+      "id": "19e0db5db0d8d5e17e",
       "store": "Walmart",
-      "title": "30-Oz Stanley Quencher H2.0 FlowState Tumbler (Twilight or Vivid Violet) $20",
-      "description": "Walmart has *30-Oz Stanley Quencher H2.0 FlowState Tumbler* (Twilight or Vivid Violet) on sale for *$19.99*. *Shipping is free* w/ Walmart+ (30-day trial for $1) or on orders of $35+.",
-      "url": "https://slickdeals.net/f/20586270-30-oz-stanley-quencher-h2-0-flowstate-tumbler-twilight-or-vivid-violet-19-99-free-shipping-w-walmart-or-on-35",
+      "title": "379-Pc LEGO Creator Fierce Shark w/ Treasure Chest (31381) $27.95",
+      "description": "Walmart [walmart.com] has *379-Piece LEGO Creator Fierce Shark w/ a Treasure Chest Building Toy* (31381) for *$27.95*. *Shipping is free* w/ Walmart+ or on orders $35+ Target [target.com] has...",
+      "url": "https://slickdeals.net/f/20587260-379-piece-lego-creator-fierce-shark-w-a-treasure-chest-building-toy-31381-27-95-free-shipping-w-walmart-or-on-35",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-25T15:11:00Z",
-      "discovered_at": "2026-12-25T19:17:11Z",
+      "published_at": "2026-12-26T17:15:48Z",
+      "discovered_at": "2026-12-26T18:01:54Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -89,15 +38,32 @@
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "1fefbf8bf1cc2ed09b",
-      "store": "Costco",
-      "title": "Costco Members: First Alert Rechargeable Heavy Duty Fire Extinguisher (3-A:40-BC) $30 + Free S&H",
-      "description": "https://www.costco.com/p/-/first-...4000112513 $10 OFF $10 manufacturer's savings is valid 12/21/26 through 1/18/27. While supplies last. Limit 10 per member. Home / Commercial Use UL Rated...",
-      "url": "https://slickdeals.net/f/20587125-first-alert-rechargeable-heavy-duty-fire-extinguisher-ul-rated-3-a-40-bc-29-99-free-shipping-costco-com",
+      "id": "9b94a91b7c61279e4c",
+      "store": "Target",
+      "title": "379-Pc LEGO Creator Fierce Shark w/ Treasure Chest (31381) $27.95",
+      "description": "Walmart [walmart.com] has *379-Piece LEGO Creator Fierce Shark w/ a Treasure Chest Building Toy* (31381) for *$27.95*. *Shipping is free* w/ Walmart+ or on orders $35+ Target [target.com] has...",
+      "url": "https://slickdeals.net/f/20587260-379-piece-lego-creator-fierce-shark-w-a-treasure-chest-building-toy-31381-27-95-free-shipping-w-walmart-or-on-35",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-25T14:52:11Z",
-      "discovered_at": "2026-12-25T19:17:11Z",
+      "published_at": "2026-12-26T17:15:48Z",
+      "discovered_at": "2026-12-26T18:01:54Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "8e8484c0e414569fcd",
+      "store": "Walgreens",
+      "title": "Gillette/Venus Razor Holiday Gift Sets from $5 Free pickup ($10 minimum)",
+      "description": "Walgreens has *select Gillette/Venus Razor Holiday Gift Sets* on sale as listed below from *$4.99*. Choose free store pickup where stock permits ($10+ order required for pickup), otherwise *shipping...",
+      "url": "https://slickdeals.net/f/20590674-50-off-gillette-venus-razor-holiday-gift-sets-from-4-99",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-26T15:55:12Z",
+      "discovered_at": "2026-12-26T18:01:54Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -114,7 +80,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T15:38:00Z",
-      "discovered_at": "2026-12-25T19:17:11Z",
+      "discovered_at": "2026-12-26T18:01:54Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -131,7 +97,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T13:15:00Z",
-      "discovered_at": "2026-12-25T19:17:11Z",
+      "discovered_at": "2026-12-26T18:01:54Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -148,7 +114,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T13:11:00Z",
-      "discovered_at": "2026-12-25T19:17:11Z",
+      "discovered_at": "2026-12-26T18:01:54Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -165,7 +131,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-16T12:39:00Z",
-      "discovered_at": "2026-12-25T19:17:11Z",
+      "discovered_at": "2026-12-26T18:01:54Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -182,7 +148,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-15T18:01:00Z",
-      "discovered_at": "2026-12-25T19:17:11Z",
+      "discovered_at": "2026-12-26T18:01:54Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -199,7 +165,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-14T18:54:00Z",
-      "discovered_at": "2026-12-25T19:17:11Z",
+      "discovered_at": "2026-12-26T18:01:54Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -210,21 +176,19 @@
   ],
   "reviewed_deals": [],
   "changes": {
-    "date": "2026-12-25",
-    "checked_at": "2026-12-25T19:17:11Z",
-    "new": 5,
+    "date": "2026-12-26",
+    "checked_at": "2026-12-26T18:01:54Z",
+    "new": 3,
     "changed": 0,
-    "no_longer_in_feed": 2,
-    "total_leads": 11,
+    "no_longer_in_feed": 5,
+    "total_leads": 9,
     "sources_successful": 2,
     "sources_total": 2
   },
   "new_ids": [
-    "bf1f43ac84d452adea",
-    "1f8b5c0308897c620f",
-    "360313df90b7055030",
-    "ff7810abe4a221e1bb",
-    "1fefbf8bf1cc2ed09b"
+    "19e0db5db0d8d5e17e",
+    "9b94a91b7c61279e4c",
+    "8e8484c0e414569fcd"
   ],
   "updated_ids": [],
   "note": "Ranked deal values are only allowed for manually reviewed deals checked today. Feed leads are not confirmed coupon stacks."
