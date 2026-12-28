@@ -1,171 +1,35 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-27T18:27:48Z",
-  "last_successful_at": "2026-12-27T18:27:48Z",
+  "checked_at": "2026-12-28T23:20:20Z",
+  "last_successful_at": "2026-12-28T23:20:20Z",
   "collector": "RSS discovery; not retailer-account checkout verification",
   "sources": [
     {
       "id": "kcl",
       "name": "The Krazy Coupon Lady RSS",
       "ok": true,
-      "offers": 136,
-      "checked_at": "2026-12-27T18:27:48Z"
+      "offers": 0,
+      "checked_at": "2026-12-28T23:20:20Z"
     },
     {
       "id": "slickdeals",
       "name": "Slickdeals frontpage RSS",
       "ok": true,
-      "offers": 5,
-      "checked_at": "2026-12-27T18:27:48Z"
+      "offers": 1,
+      "checked_at": "2026-12-28T23:20:20Z"
     }
   ],
   "leads": [
     {
-      "id": "0a47f65a75b6786139",
+      "id": "693429f6ad65efb13f",
       "store": "Walgreens",
-      "title": "Walgreens Pickup: 12-Oz Thayers Witch Hazel Facial Toner w/ Aloe 2 for $1.60 (or Less) + Free Store Pickup on $10+",
-      "description": "[list=1][*]Add two (2), Thayers Witch Hazel Facial Toner With Aloe Original, 12.0 fl oz [walgreens.com], priced at $6.79[*]Clip the $6 off 2 manufacturer's coupon[*]Clip the $3 off 1 monthly coupon...",
-      "url": "https://slickdeals.net/f/20594493-thayers-witch-hazel-facial-toner-with-aloe-original-12-0-fl-oz-2-for-1-42-0-71-each",
+      "title": "2-Pk 0.25-Oz Bathroom Air Freshener $2.70 + Free Pickup on $10+",
+      "description": "1. Add 1 of the Febreze Bathroom Air Freshener, Odor-Fighting - 0.25 fl oz x 2 pack [walgreens.com], on sale for $5.99 2. Clip the $3 off 1 coupon on product page 3. In cart, apply promo code:...",
+      "url": "https://slickdeals.net/f/20594616-febreze-bathroom-air-freshener-odor-fighting-0-25-fl-oz-x-2-pack-2-69",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-27T16:54:45Z",
-      "discovered_at": "2026-12-27T18:27:48Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "f7d84a9e315b1d5ef9",
-      "store": "Walmart",
-      "title": "8-Pc Hyper Tough Heavy-Duty T-Handle Hex Key Set $23.75",
-      "description": "Walmart [walmart.com] has *Hyper Tough 8-Piece Heavy-Duty T-Handle Hex Key Set (HT59)* on sale for *$23.74*. Shipping is free w/ Walmart+ ($1 trial available [walmart.com]) or on orders $35+. ...",
-      "url": "https://slickdeals.net/f/20593281-hyper-tough-8-piece-heavy-duty-t-handle-hex-key-set-23-74-free-shipping-w-walmart-or-on-35",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-27T16:09:22Z",
-      "discovered_at": "2026-12-27T18:27:48Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "6c687b9bd7ff8e336f",
-      "store": "Walmart",
-      "title": "70\" x 100\" MUK LUKS Extra Large Family Throw Blanket (Various) $15",
-      "description": "Walmart has *70\" x 100\" MUK LUKS Extra Large Family Throw Blanket* (Various) on sale for *$15*. *Shipping is free* w/ Walmart+ (30-day trial for $1) or on orders of $35+.",
-      "url": "https://slickdeals.net/f/20593389-15-fs-walmart-or-pick-up-where-available-muk-luks-extra-large-family-throw-blanket-in-three-color-options",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-27T15:02:24Z",
-      "discovered_at": "2026-12-27T18:27:48Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "5a782add87e55e150c",
-      "store": "Costco",
-      "title": "Costco Members: Nike Men's Club Fleece Hoodie (Navy or Grey) $30 + Free S&H",
-      "description": "Nike Men's Club Fleece Hoodie (Navy or Grey) [costco.com] on sale for $29.99. As low as $24.99 each when you buy more & save (see below). Shipping is free. Item also qualifies for Buy More &...",
-      "url": "https://slickdeals.net/f/20586693-costco-members-nike-men-s-club-fleece-hoodie-navy-or-grey-29-99-fs",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-27T13:17:58Z",
-      "discovered_at": "2026-12-27T18:27:48Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "53a222e876ec2f85d4",
-      "store": "Walgreens",
-      "title": "16-Oz Dawn Limited Edition Powerwash Dish Spray (Frosted Cranberry or Fresh Pine) $1.30 & More + Free Pickup on $10+",
-      "description": "1. Add 1 Dawn Limited Edition Powerwash Dish Spray, 16.0 fl oz, on clearance for $3.29 * Frosted Cranberry [walgreens.com] * Fresh Pine [walgreens.com] 2. Clip the $2 off 1 coupon on product...",
-      "url": "https://slickdeals.net/f/20594271-dawn-limited-edition-powerwash-dish-spray-16-0-fl-oz-frosted-cranberry-or-fresh-pine-1-29-and-more",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-27T12:36:30Z",
-      "discovered_at": "2026-12-27T18:27:48Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "8c012dba13e65b07a8",
-      "store": "Dollar General",
-      "title": "Dollar General Saturday Deals: $0.98 Classico, Cheetos, 7UP, and More",
-      "description": "",
-      "url": "https://thekrazycouponlady.com/2026/12/16/dollar-general-saturday-deals-0-98-classico-cheetos-7up-and-more/",
-      "source": "The Krazy Coupon Lady RSS",
-      "source_id": "kcl",
-      "published_at": "2026-12-16T15:38:00Z",
-      "discovered_at": "2026-12-27T18:27:48Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "28c237afdf05e1b4a5",
-      "store": "Kroger",
-      "title": "Head & Shoulders Hair Care, Only $9.99 at Kroger With Coupon ($5 Savings)",
-      "description": "",
-      "url": "https://thekrazycouponlady.com/2026/12/16/head-and-shoulders-hair-care-only-9-99-at-kroger-with-coupon-5-savings/",
-      "source": "The Krazy Coupon Lady RSS",
-      "source_id": "kcl",
-      "published_at": "2026-12-16T13:15:00Z",
-      "discovered_at": "2026-12-27T18:27:48Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "58d9b0c33eaa9a78e7",
-      "store": "Kroger",
-      "title": "Old Spice Body Wash or Deodorant, Only $5.99 at Kroger With App Coupon",
-      "description": "",
-      "url": "https://thekrazycouponlady.com/2026/12/16/old-spice-body-wash-or-deodorant-only-5-99-at-kroger-with-app-coupon/",
-      "source": "The Krazy Coupon Lady RSS",
-      "source_id": "kcl",
-      "published_at": "2026-12-16T13:11:00Z",
-      "discovered_at": "2026-12-27T18:27:48Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "2697075ff5ff63793c",
-      "store": "CVS",
-      "title": "CVS Shopping Haul: Pay Under $10 for $51 Worth of Items",
-      "description": "",
-      "url": "https://thekrazycouponlady.com/2026/12/16/cvs-shopping-haul-pay-under-10-for-51-worth-of-items/",
-      "source": "The Krazy Coupon Lady RSS",
-      "source_id": "kcl",
-      "published_at": "2026-12-16T12:39:00Z",
-      "discovered_at": "2026-12-27T18:27:48Z",
+      "published_at": "2026-12-28T19:59:09Z",
+      "discovered_at": "2026-12-28T23:20:20Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -176,21 +40,17 @@
   ],
   "reviewed_deals": [],
   "changes": {
-    "date": "2026-12-27",
-    "checked_at": "2026-12-27T18:27:48Z",
-    "new": 5,
+    "date": "2026-12-28",
+    "checked_at": "2026-12-28T23:20:20Z",
+    "new": 1,
     "changed": 0,
-    "no_longer_in_feed": 5,
-    "total_leads": 9,
+    "no_longer_in_feed": 9,
+    "total_leads": 1,
     "sources_successful": 2,
     "sources_total": 2
   },
   "new_ids": [
-    "0a47f65a75b6786139",
-    "f7d84a9e315b1d5ef9",
-    "6c687b9bd7ff8e336f",
-    "5a782add87e55e150c",
-    "53a222e876ec2f85d4"
+    "693429f6ad65efb13f"
   ],
   "updated_ids": [],
   "note": "Ranked deal values are only allowed for manually reviewed deals checked today. Feed leads are not confirmed coupon stacks."
