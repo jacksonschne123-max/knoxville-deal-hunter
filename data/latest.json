@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-28T23:20:20Z",
-  "last_successful_at": "2026-12-28T23:20:20Z",
+  "checked_at": "2026-12-29T20:45:34Z",
+  "last_successful_at": "2026-12-29T20:45:34Z",
   "collector": "RSS discovery; not retailer-account checkout verification",
   "sources": [
     {
@@ -9,27 +9,148 @@
       "name": "The Krazy Coupon Lady RSS",
       "ok": true,
       "offers": 0,
-      "checked_at": "2026-12-28T23:20:20Z"
+      "checked_at": "2026-12-29T20:45:34Z"
     },
     {
       "id": "slickdeals",
       "name": "Slickdeals frontpage RSS",
       "ok": true,
-      "offers": 1,
-      "checked_at": "2026-12-28T23:20:20Z"
+      "offers": 8,
+      "checked_at": "2026-12-29T20:45:34Z"
     }
   ],
   "leads": [
     {
-      "id": "693429f6ad65efb13f",
-      "store": "Walgreens",
-      "title": "2-Pk 0.25-Oz Bathroom Air Freshener $2.70 + Free Pickup on $10+",
-      "description": "1. Add 1 of the Febreze Bathroom Air Freshener, Odor-Fighting - 0.25 fl oz x 2 pack [walgreens.com], on sale for $5.99 2. Clip the $3 off 1 coupon on product page 3. In cart, apply promo code:...",
-      "url": "https://slickdeals.net/f/20594616-febreze-bathroom-air-freshener-odor-fighting-0-25-fl-oz-x-2-pack-2-69",
+      "id": "52ae1111053693aace",
+      "store": "Walmart",
+      "title": "Gillette Mach3 Razor for Men (1 Razor Handle + 1 Blade Refill) + $3 Walmart Cash $5.80",
+      "description": "Amazon.com has Gillette Mach3 Razor for Men, 1 Razor Handle + 1 Blade Refill for $5.79. Shipping is free with Prime or on $35+ orders. https://www.amazon.com/dp/B0092K7C1O?th=1",
+      "url": "https://slickdeals.net/f/20596827-5-79-gillette-mach3-razor-for-men-1-razor-handle-1-blade-refill-at-amazon",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-28T19:59:09Z",
-      "discovered_at": "2026-12-28T23:20:20Z",
+      "published_at": "2026-12-29T19:42:50Z",
+      "discovered_at": "2026-12-29T20:45:34Z",
+      "signals": [
+        "Price/reward amount mentioned",
+        "Mentions rewards"
+      ],
+      "priority_score": 43,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "970aea21cd6021d439",
+      "store": "CVS",
+      "title": "3-Ct 2.4-Oz Crest 3D White Toothpaste + $5 ExtraBucks Rewards $7 + Free Pickup",
+      "description": ".66 each with ECB -Buy 3 x Crest 3D White Fluoride Anticavity Whitening Toothpaste, Radiant Mint, 2.4 OZ -Clip $5 coupon https://www.cvs.com/shop/crest-3d...37_1090966 -Pay $6.97 -Get $5...",
+      "url": "https://slickdeals.net/f/20594259-cvs-3x-crest-3d-white-fluoride-anticavity-whitening-toothpaste-radiant-mint-2-4-oz-get-5-extra-care-bucks-pay-6-97ac",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-29T18:22:58Z",
+      "discovered_at": "2026-12-29T20:45:34Z",
+      "signals": [
+        "Price/reward amount mentioned",
+        "Mentions rewards"
+      ],
+      "priority_score": 43,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "94dc8f1926cf5409a6",
+      "store": "Walmart",
+      "title": "24-Ct 2.8\" Holiday Time Silver Ball Shatterproof Christmas Ornaments $1.50 + Free Pickup (Select Locations)",
+      "description": "Walmart [walmart.com] has *Holiday Time 24-Count Silver Ball Shatterproof Christmas Ornaments* on sale for *$1.49* with free store pickup. Other colors may be available (YMMV). I see the...",
+      "url": "https://slickdeals.net/f/20603940-holiday-time-24-count-silver-ball-shatterproof-christmas-ornaments-1-49-at-walmart-w-free-store-pickup",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-29T19:49:00Z",
+      "discovered_at": "2026-12-29T20:45:34Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "076f15d20529a4e6fa",
+      "store": "Target",
+      "title": "65\" Hiro H65C4C4 4K HDR LED Smart Roku TV $230 + Free S&H",
+      "description": "https://www.target.com/p/hiro-4k-...t=94728910",
+      "url": "https://slickdeals.net/f/20594787-230-218-50-red-card-target-hiro-65-4k-hdr-smart-tv-flat-screen-led-television-with-roku-tv-and-dolby-audio-streaming",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-29T18:45:05Z",
+      "discovered_at": "2026-12-29T20:45:34Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "81dfdd77b78abf8740",
+      "store": "Walmart",
+      "title": "Men's NBA Graphic Shorts: Knicks from $6.55, Warriors $7, Celtics from $6.05 & More",
+      "description": "Walmart [walmart.com] has *NBA Men's Boston Celtics Mineral Wash Graphic Shorts, Pine Green, L* on sale for *$6.99*. *Available:*[list][*]Boston Celtics Pine Green Mineral Wash[list][*]S...",
+      "url": "https://slickdeals.net/f/20593308-6-99-nba-men-s-boston-celtics-mineral-wash-graphic-shorts",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-29T18:38:29Z",
+      "discovered_at": "2026-12-29T20:45:34Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "03df45ff17680fb169",
+      "store": "Walmart",
+      "title": "MLB Boys Classic Fit Baseball Jerseys (Various Teams) from $7",
+      "description": "Walmart has MLB Boys baseball jerseys with prices as low as $7.66. Shipping is free for WM+ members or on orders $35+. Ex deals, prices and sizes may vary based on selection: *$7.15, St. Louis...",
+      "url": "https://slickdeals.net/f/20592501-wm-boys-mlb-licensed-jerseys-as-low-as-7-15-cardinals-rangers-phillies-and-more",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-29T18:09:34Z",
+      "discovered_at": "2026-12-29T20:45:34Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "5c10c3d55cd9ce64b7",
+      "store": "Walmart",
+      "title": "Men's & Men's Big & Tall NBA Fleece Jogger Pants (various) from $9.90",
+      "description": "Walmart has NBA Men's and Big and Tall Fleece Jogger Pants for as low as $9.88. Shipping is free with WM+ or on orders $35+. *Example deals, sizes and prices may vary based on selection:* *...",
+      "url": "https://slickdeals.net/f/20594703-as-low-as-9-88-wm-nba-men-s-and-big-and-tall-fleece-jogger-pants-bulls-celtics-warriors-and-more",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-29T17:29:11Z",
+      "discovered_at": "2026-12-29T20:45:34Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "6ce12f339e27ce9085",
+      "store": "Walmart",
+      "title": "Select Stores: 17.4-Oz Elf Cereal (Vanilla Corn Puffs w/ Holiday Marshmallows) from $1 + Free Pickup",
+      "description": "Available for pickup and shipping. May not be available at every location. https://www.walmart.com/ip/Elf-Ce...om=/search",
+      "url": "https://slickdeals.net/f/20592288-ymmv-elf-cereal-vanilla-corn-puffs-with-elf-inspired-holiday-marshmallows-17-4-oz-2",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2026-12-29T17:27:49Z",
+      "discovered_at": "2026-12-29T20:45:34Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -40,17 +161,24 @@
   ],
   "reviewed_deals": [],
   "changes": {
-    "date": "2026-12-28",
-    "checked_at": "2026-12-28T23:20:20Z",
-    "new": 1,
+    "date": "2026-12-29",
+    "checked_at": "2026-12-29T20:45:34Z",
+    "new": 8,
     "changed": 0,
-    "no_longer_in_feed": 9,
-    "total_leads": 1,
+    "no_longer_in_feed": 1,
+    "total_leads": 8,
     "sources_successful": 2,
     "sources_total": 2
   },
   "new_ids": [
-    "693429f6ad65efb13f"
+    "52ae1111053693aace",
+    "970aea21cd6021d439",
+    "94dc8f1926cf5409a6",
+    "076f15d20529a4e6fa",
+    "81dfdd77b78abf8740",
+    "03df45ff17680fb169",
+    "5c10c3d55cd9ce64b7",
+    "6ce12f339e27ce9085"
   ],
   "updated_ids": [],
   "note": "Ranked deal values are only allowed for manually reviewed deals checked today. Feed leads are not confirmed coupon stacks."
