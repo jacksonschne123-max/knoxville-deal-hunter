@@ -1,88 +1,86 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-29T20:45:34Z",
-  "last_successful_at": "2026-12-29T20:45:34Z",
+  "checked_at": "2026-12-30T23:43:23Z",
+  "last_successful_at": "2026-12-30T23:43:23Z",
   "collector": "RSS discovery; not retailer-account checkout verification",
   "sources": [
     {
       "id": "kcl",
       "name": "The Krazy Coupon Lady RSS",
       "ok": true,
-      "offers": 0,
-      "checked_at": "2026-12-29T20:45:34Z"
+      "offers": 408,
+      "checked_at": "2026-12-30T23:43:23Z"
     },
     {
       "id": "slickdeals",
       "name": "Slickdeals frontpage RSS",
       "ok": true,
-      "offers": 8,
-      "checked_at": "2026-12-29T20:45:34Z"
+      "offers": 1,
+      "checked_at": "2026-12-30T23:43:23Z"
     }
   ],
   "leads": [
     {
-      "id": "52ae1111053693aace",
-      "store": "Walmart",
-      "title": "Gillette Mach3 Razor for Men (1 Razor Handle + 1 Blade Refill) + $3 Walmart Cash $5.80",
-      "description": "Amazon.com has Gillette Mach3 Razor for Men, 1 Razor Handle + 1 Blade Refill for $5.79. Shipping is free with Prime or on $35+ orders. https://www.amazon.com/dp/B0092K7C1O?th=1",
-      "url": "https://slickdeals.net/f/20596827-5-79-gillette-mach3-razor-for-men-1-razor-handle-1-blade-refill-at-amazon",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-29T19:42:50Z",
-      "discovered_at": "2026-12-29T20:45:34Z",
+      "id": "b4eb538eb29a636595",
+      "store": "Walgreens",
+      "title": "Christmas Clearance Finds: Up to 70% Off at Kroger, Walgreens, Target, More",
+      "description": "",
+      "url": "https://thekrazycouponlady.com/2026/12/27/in-store-christmas-clearance-roundup-up-to-70-off-at-kroger-walgreens-target-more/",
+      "source": "The Krazy Coupon Lady RSS",
+      "source_id": "kcl",
+      "published_at": "2026-12-27T16:59:00Z",
+      "discovered_at": "2026-12-30T23:43:23Z",
       "signals": [
-        "Price/reward amount mentioned",
-        "Mentions rewards"
+        "70% advertised"
       ],
-      "priority_score": 43,
+      "priority_score": 60,
       "stage": "research_lead",
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "970aea21cd6021d439",
-      "store": "CVS",
-      "title": "3-Ct 2.4-Oz Crest 3D White Toothpaste + $5 ExtraBucks Rewards $7 + Free Pickup",
-      "description": ".66 each with ECB -Buy 3 x Crest 3D White Fluoride Anticavity Whitening Toothpaste, Radiant Mint, 2.4 OZ -Clip $5 coupon https://www.cvs.com/shop/crest-3d...37_1090966 -Pay $6.97 -Get $5...",
-      "url": "https://slickdeals.net/f/20594259-cvs-3x-crest-3d-white-fluoride-anticavity-whitening-toothpaste-radiant-mint-2-4-oz-get-5-extra-care-bucks-pay-6-97ac",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-29T18:22:58Z",
-      "discovered_at": "2026-12-29T20:45:34Z",
-      "signals": [
-        "Price/reward amount mentioned",
-        "Mentions rewards"
-      ],
-      "priority_score": 43,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "94dc8f1926cf5409a6",
-      "store": "Walmart",
-      "title": "24-Ct 2.8\" Holiday Time Silver Ball Shatterproof Christmas Ornaments $1.50 + Free Pickup (Select Locations)",
-      "description": "Walmart [walmart.com] has *Holiday Time 24-Count Silver Ball Shatterproof Christmas Ornaments* on sale for *$1.49* with free store pickup. Other colors may be available (YMMV). I see the...",
-      "url": "https://slickdeals.net/f/20603940-holiday-time-24-count-silver-ball-shatterproof-christmas-ornaments-1-49-at-walmart-w-free-store-pickup",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-29T19:49:00Z",
-      "discovered_at": "2026-12-29T20:45:34Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
-      "stage": "research_lead",
-      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
-    },
-    {
-      "id": "076f15d20529a4e6fa",
+      "id": "50c3130144f322cacf",
       "store": "Target",
-      "title": "65\" Hiro H65C4C4 4K HDR LED Smart Roku TV $230 + Free S&H",
-      "description": "https://www.target.com/p/hiro-4k-...t=94728910",
-      "url": "https://slickdeals.net/f/20594787-230-218-50-red-card-target-hiro-65-4k-hdr-smart-tv-flat-screen-led-television-with-roku-tv-and-dolby-audio-streaming",
+      "title": "Christmas Clearance Finds: Up to 70% Off at Kroger, Walgreens, Target, More",
+      "description": "",
+      "url": "https://thekrazycouponlady.com/2026/12/27/in-store-christmas-clearance-roundup-up-to-70-off-at-kroger-walgreens-target-more/",
+      "source": "The Krazy Coupon Lady RSS",
+      "source_id": "kcl",
+      "published_at": "2026-12-27T16:59:00Z",
+      "discovered_at": "2026-12-30T23:43:23Z",
+      "signals": [
+        "70% advertised"
+      ],
+      "priority_score": 60,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "004bcacfa089625394",
+      "store": "Walgreens",
+      "title": "Eucerin Body Lotion Is Up to 51% Off at Walgreens",
+      "description": "",
+      "url": "https://thekrazycouponlady.com/2026/12/28/eucerin-body-lotion-is-up-to-51-off-at-walgreens/",
+      "source": "The Krazy Coupon Lady RSS",
+      "source_id": "kcl",
+      "published_at": "2026-12-28T16:07:00Z",
+      "discovered_at": "2026-12-30T23:43:23Z",
+      "signals": [
+        "51% advertised"
+      ],
+      "priority_score": 51,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "e30074c5f10a482ea7",
+      "store": "Walmart",
+      "title": "10' Ainfox Offset Cantilever Patio Umbrella w/ Cross Base & w/ 360° Rotation $75 + Free S&H",
+      "description": "Ainfox LLC via Walmart [walmart.com] has *Ainfox 10' Offset Cantilever Patio Umbrella w/ 360° Rotation, 5-Level Tilt, UPF 50+ Canopy (Khaki)* on sale for *$75*. *Shipping is free*. ...",
+      "url": "https://slickdeals.net/f/20608758-ainfox-10-offset-cantilever-patio-umbrella-w-360-rotation-5-level-tilt-upf-50-canopy-khaki-75-free-shipping",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-29T18:45:05Z",
-      "discovered_at": "2026-12-29T20:45:34Z",
+      "published_at": "2026-12-30T21:47:02Z",
+      "discovered_at": "2026-12-30T23:43:23Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -91,15 +89,15 @@
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "81dfdd77b78abf8740",
-      "store": "Walmart",
-      "title": "Men's NBA Graphic Shorts: Knicks from $6.55, Warriors $7, Celtics from $6.05 & More",
-      "description": "Walmart [walmart.com] has *NBA Men's Boston Celtics Mineral Wash Graphic Shorts, Pine Green, L* on sale for *$6.99*. *Available:*[list][*]Boston Celtics Pine Green Mineral Wash[list][*]S...",
-      "url": "https://slickdeals.net/f/20593308-6-99-nba-men-s-boston-celtics-mineral-wash-graphic-shorts",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-29T18:38:29Z",
-      "discovered_at": "2026-12-29T20:45:34Z",
+      "id": "c74a5c552acac04945",
+      "store": "Dollar General",
+      "title": "Dollar General Saturday Deals: $0.71 Pantene, Crest, Oral-B, and Colgate",
+      "description": "",
+      "url": "https://thekrazycouponlady.com/2026/12/30/dollar-general-saturday-deals-0-71-pantene-crest-oral-b-and-colgate/",
+      "source": "The Krazy Coupon Lady RSS",
+      "source_id": "kcl",
+      "published_at": "2026-12-30T15:24:00Z",
+      "discovered_at": "2026-12-30T23:43:23Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -108,15 +106,15 @@
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "03df45ff17680fb169",
-      "store": "Walmart",
-      "title": "MLB Boys Classic Fit Baseball Jerseys (Various Teams) from $7",
-      "description": "Walmart has MLB Boys baseball jerseys with prices as low as $7.66. Shipping is free for WM+ members or on orders $35+. Ex deals, prices and sizes may vary based on selection: *$7.15, St. Louis...",
-      "url": "https://slickdeals.net/f/20592501-wm-boys-mlb-licensed-jerseys-as-low-as-7-15-cardinals-rangers-phillies-and-more",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-29T18:09:34Z",
-      "discovered_at": "2026-12-29T20:45:34Z",
+      "id": "0bd4cdf23507d48494",
+      "store": "CVS",
+      "title": "CVS Shopping Haul: Pay Only $5.62 for $52.92 Worth of Essentials",
+      "description": "",
+      "url": "https://thekrazycouponlady.com/2026/12/29/cvs-shopping-haul-pay-only-5-62-for-52-92-worth-of-essentials/",
+      "source": "The Krazy Coupon Lady RSS",
+      "source_id": "kcl",
+      "published_at": "2026-12-29T16:17:00Z",
+      "discovered_at": "2026-12-30T23:43:23Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -125,15 +123,15 @@
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "5c10c3d55cd9ce64b7",
-      "store": "Walmart",
-      "title": "Men's & Men's Big & Tall NBA Fleece Jogger Pants (various) from $9.90",
-      "description": "Walmart has NBA Men's and Big and Tall Fleece Jogger Pants for as low as $9.88. Shipping is free with WM+ or on orders $35+. *Example deals, sizes and prices may vary based on selection:* *...",
-      "url": "https://slickdeals.net/f/20594703-as-low-as-9-88-wm-nba-men-s-and-big-and-tall-fleece-jogger-pants-bulls-celtics-warriors-and-more",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-29T17:29:11Z",
-      "discovered_at": "2026-12-29T20:45:34Z",
+      "id": "f18f8ba5e0400af1a0",
+      "store": "Costco",
+      "title": "Score a Costco Gold Star Membership for Just $20 After Shop Card",
+      "description": "",
+      "url": "https://thekrazycouponlady.com/2026/12/27/score-a-costco-gold-star-membership-for-just-20-after-shop-card/",
+      "source": "The Krazy Coupon Lady RSS",
+      "source_id": "kcl",
+      "published_at": "2026-12-27T16:33:00Z",
+      "discovered_at": "2026-12-30T23:43:23Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -142,43 +140,121 @@
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "6ce12f339e27ce9085",
-      "store": "Walmart",
-      "title": "Select Stores: 17.4-Oz Elf Cereal (Vanilla Corn Puffs w/ Holiday Marshmallows) from $1 + Free Pickup",
-      "description": "Available for pickup and shipping. May not be available at every location. https://www.walmart.com/ip/Elf-Ce...om=/search",
-      "url": "https://slickdeals.net/f/20592288-ymmv-elf-cereal-vanilla-corn-puffs-with-elf-inspired-holiday-marshmallows-17-4-oz-2",
-      "source": "Slickdeals frontpage RSS",
-      "source_id": "slickdeals",
-      "published_at": "2026-12-29T17:27:49Z",
-      "discovered_at": "2026-12-29T20:45:34Z",
-      "signals": [
-        "Price/reward amount mentioned"
-      ],
-      "priority_score": 8,
+      "id": "64dfb80d8aa1963b56",
+      "store": "Walgreens",
+      "title": "Save Up to 58% on NIVEA Body Lotion at Walgreens",
+      "description": "",
+      "url": "https://thekrazycouponlady.com/2026/12/28/save-up-to-58-on-nivea-body-lotion-at-walgreens/",
+      "source": "The Krazy Coupon Lady RSS",
+      "source_id": "kcl",
+      "published_at": "2026-12-28T17:20:00Z",
+      "discovered_at": "2026-12-30T23:43:23Z",
+      "signals": [],
+      "priority_score": 0,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "e84d7041f8cbe5ec66",
+      "store": "Walgreens",
+      "title": "Save Up to 33% on Aquaphor Lip Care at Walgreens",
+      "description": "",
+      "url": "https://thekrazycouponlady.com/2026/12/28/save-up-to-33-on-aquaphor-lip-care-at-walgreens/",
+      "source": "The Krazy Coupon Lady RSS",
+      "source_id": "kcl",
+      "published_at": "2026-12-28T16:35:00Z",
+      "discovered_at": "2026-12-30T23:43:23Z",
+      "signals": [],
+      "priority_score": 0,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "4f429d0fdc8ab62a19",
+      "store": "Walgreens",
+      "title": "Save Up to 36% on One A Day®, Aleve®, and Alka-Seltzer Cold® at Walgreens",
+      "description": "",
+      "url": "https://thekrazycouponlady.com/2026/12/27/save-up-to-36-on-one-a-day-r-aleve-r-and-alka-seltzer-cold-r-at-walgreens/",
+      "source": "The Krazy Coupon Lady RSS",
+      "source_id": "kcl",
+      "published_at": "2026-12-27T14:47:00Z",
+      "discovered_at": "2026-12-30T23:43:23Z",
+      "signals": [],
+      "priority_score": 0,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "c36c912ae08e2c4533",
+      "store": "Walgreens",
+      "title": "Save Up to 61% on Natrol® Products at CVS and Walgreens",
+      "description": "",
+      "url": "https://thekrazycouponlady.com/2026/12/27/save-up-to-61-on-natrol-r-products-at-cvs-and-walgreens/",
+      "source": "The Krazy Coupon Lady RSS",
+      "source_id": "kcl",
+      "published_at": "2026-12-27T14:39:00Z",
+      "discovered_at": "2026-12-30T23:43:23Z",
+      "signals": [],
+      "priority_score": 0,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "1bc54506c864fa1999",
+      "store": "CVS",
+      "title": "Save Up to 61% on Natrol® Products at CVS and Walgreens",
+      "description": "",
+      "url": "https://thekrazycouponlady.com/2026/12/27/save-up-to-61-on-natrol-r-products-at-cvs-and-walgreens/",
+      "source": "The Krazy Coupon Lady RSS",
+      "source_id": "kcl",
+      "published_at": "2026-12-27T14:39:00Z",
+      "discovered_at": "2026-12-30T23:43:23Z",
+      "signals": [],
+      "priority_score": 0,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "433f253da2ca295cf3",
+      "store": "Walgreens",
+      "title": "Easy Deals: Save Up to 40% on Poise and Depend Products at Walgreens",
+      "description": "",
+      "url": "https://thekrazycouponlady.com/2026/12/27/easy-deals-save-up-to-40-on-poise-and-depend-products-at-walgreens/",
+      "source": "The Krazy Coupon Lady RSS",
+      "source_id": "kcl",
+      "published_at": "2026-12-27T14:31:00Z",
+      "discovered_at": "2026-12-30T23:43:23Z",
+      "signals": [],
+      "priority_score": 0,
       "stage": "research_lead",
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     }
   ],
   "reviewed_deals": [],
   "changes": {
-    "date": "2026-12-29",
-    "checked_at": "2026-12-29T20:45:34Z",
-    "new": 8,
+    "date": "2026-12-30",
+    "checked_at": "2026-12-30T23:43:23Z",
+    "new": 13,
     "changed": 0,
-    "no_longer_in_feed": 1,
-    "total_leads": 8,
+    "no_longer_in_feed": 8,
+    "total_leads": 13,
     "sources_successful": 2,
     "sources_total": 2
   },
   "new_ids": [
-    "52ae1111053693aace",
-    "970aea21cd6021d439",
-    "94dc8f1926cf5409a6",
-    "076f15d20529a4e6fa",
-    "81dfdd77b78abf8740",
-    "03df45ff17680fb169",
-    "5c10c3d55cd9ce64b7",
-    "6ce12f339e27ce9085"
+    "b4eb538eb29a636595",
+    "50c3130144f322cacf",
+    "004bcacfa089625394",
+    "e30074c5f10a482ea7",
+    "c74a5c552acac04945",
+    "0bd4cdf23507d48494",
+    "f18f8ba5e0400af1a0",
+    "64dfb80d8aa1963b56",
+    "e84d7041f8cbe5ec66",
+    "4f429d0fdc8ab62a19",
+    "c36c912ae08e2c4533",
+    "1bc54506c864fa1999",
+    "433f253da2ca295cf3"
   ],
   "updated_ids": [],
   "note": "Ranked deal values are only allowed for manually reviewed deals checked today. Feed leads are not confirmed coupon stacks."
