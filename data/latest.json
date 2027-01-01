@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-12-31T20:30:40Z",
-  "last_successful_at": "2026-12-31T20:30:40Z",
+  "checked_at": "2027-01-01T20:50:24Z",
+  "last_successful_at": "2027-01-01T20:50:24Z",
   "collector": "RSS discovery; not retailer-account checkout verification",
   "sources": [
     {
@@ -9,14 +9,14 @@
       "name": "The Krazy Coupon Lady RSS",
       "ok": true,
       "offers": 408,
-      "checked_at": "2026-12-31T20:30:40Z"
+      "checked_at": "2027-01-01T20:50:24Z"
     },
     {
       "id": "slickdeals",
       "name": "Slickdeals frontpage RSS",
       "ok": true,
-      "offers": 2,
-      "checked_at": "2026-12-31T20:30:40Z"
+      "offers": 4,
+      "checked_at": "2027-01-01T20:50:24Z"
     }
   ],
   "leads": [
@@ -29,7 +29,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-27T16:59:00Z",
-      "discovered_at": "2026-12-31T20:30:40Z",
+      "discovered_at": "2027-01-01T20:50:24Z",
       "signals": [
         "70% advertised"
       ],
@@ -46,7 +46,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-27T16:59:00Z",
-      "discovered_at": "2026-12-31T20:30:40Z",
+      "discovered_at": "2027-01-01T20:50:24Z",
       "signals": [
         "70% advertised"
       ],
@@ -63,7 +63,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-28T16:07:00Z",
-      "discovered_at": "2026-12-31T20:30:40Z",
+      "discovered_at": "2027-01-01T20:50:24Z",
       "signals": [
         "51% advertised"
       ],
@@ -72,15 +72,15 @@
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "c73e8430775ab4688e",
-      "store": "Walmart",
-      "title": "Anker Soundcore Life Q20 Wireless Hybrid ANC Over Ear Headphones (Black) $25.65",
-      "description": "Sold by AnkerDirect, Fulfilled by Walmart. Shipping is free for orders $35+ or with Walmart+ *Make sure to clip the extra savings on the product page to bring the price down to $25.64* ...",
-      "url": "https://slickdeals.net/f/20610627-soundcore-life-q20-wireless-over-ear-bluetooth-headphones-25-64-walmart",
+      "id": "b29260ea04872ef8d1",
+      "store": "Costco",
+      "title": "Costco Members: 65\" LG OLED evo AI 4K Smart TV + 5-Yr Warranty: C6 $1200, G5 $1300 + Free Delivery",
+      "description": "Costco Wholesale has for *Members:* *65\" LG* *G5* *OLED evo AI 4K Smart TV* (2025, OLED65G5WUA) *+ 5-Year Warranty + Angi Premier 1-Pro TV Mounting Service* for *$1299.99*. *Delivery is free*. *...",
+      "url": "https://slickdeals.net/f/20616384-costco-members-65-lg-oled-evo-ai-4k-smart-tv-5-yr-warranty-c6-1200-g5-1300-free-delivery",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-31T20:01:59Z",
-      "discovered_at": "2026-12-31T20:30:40Z",
+      "published_at": "2027-01-01T19:15:29Z",
+      "discovered_at": "2027-01-01T20:50:24Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -89,15 +89,49 @@
       "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
     },
     {
-      "id": "c6073fa404e34e1395",
-      "store": "Walmart",
-      "title": "1kg Flashforge ASA 1.75mm UV-Resistant Satin Finish 3D Printer Filament 3 for $38 + Free S&H",
-      "description": "My first post so be gentle lol. I've been picking up way too much filament on all the Christmas and end of year sales. Walmart (sold and shipped by Flashforge 3D Printer, Pro Seller) has an automatic...",
-      "url": "https://slickdeals.net/f/20609688-3x-1kg-flashforge-asa-1-75mm-filament-satin-black-white-iron-gray-37-98-12-66-kg-free-shipping-at-walmart",
+      "id": "5193045f576c68b338",
+      "store": "Costco",
+      "title": "Costco: 13\" MacBook Air Laptop: Apple M5 Chip, 16GB RAM, 512GB SSD $1000 & More + Free S&H",
+      "description": "Costco offers MacBook Air Laptop (13-inch) with Apple M5 Chip, 16GB RAM, 512GB SSD [costco.com] on sale for $999.99. Shipping is free. Also available: MacBook Air Laptop (13-inch) with Apple...",
+      "url": "https://slickdeals.net/f/20615031-costco-members-macbook-air-laptop-13-inch-with-apple-m5-chip-16gb-ram-512gb-ssd-999-99-fs",
       "source": "Slickdeals frontpage RSS",
       "source_id": "slickdeals",
-      "published_at": "2026-12-31T18:12:00Z",
-      "discovered_at": "2026-12-31T20:30:40Z",
+      "published_at": "2027-01-01T18:16:01Z",
+      "discovered_at": "2027-01-01T20:50:24Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "ab2474b35095381152",
+      "store": "Costco",
+      "title": "Costco: Apple Watch Series 12 (GPS + Cellular) 46mm Case w/ Sport Band (Size M/L) $450 + $4.99 S&H",
+      "description": "Costco offers Apple Watch Series 12 (GPS + Cellular) 46mm Case with Sport Band (Size M/L), 4 colors [costco.com] on sale for $449.99. Shipping is $4.99",
+      "url": "https://slickdeals.net/f/20615196-costco-members-apple-watch-series-12-gps-cellular-46mm-case-with-sport-band-size-m-l-4-colors-449-99-4-99-s-h",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2027-01-01T17:41:54Z",
+      "discovered_at": "2027-01-01T20:50:24Z",
+      "signals": [
+        "Price/reward amount mentioned"
+      ],
+      "priority_score": 8,
+      "stage": "research_lead",
+      "notice": "Published deal lead only. Verify local price, quantities, account coupons, stacking, and reward terms before purchase."
+    },
+    {
+      "id": "025f323828a093a3d9",
+      "store": "Walmart",
+      "title": "329-pc LEGO Speed Champions Ferrari 499P Toy Car (77261) $24",
+      "description": "LEGO Speed Champions Ferrari 499P Race Car Building Toy Set 77261, Ages 9+, 329 Pieces $24 https://www.walmart.com/ip/LEGO-S...8682050438 and Amazon https://www.amazon.com/dp/B0G2T43599 ...",
+      "url": "https://slickdeals.net/f/20611596-lego-speed-champions-ferrari-499p-77261-24",
+      "source": "Slickdeals frontpage RSS",
+      "source_id": "slickdeals",
+      "published_at": "2027-01-01T16:36:28Z",
+      "discovered_at": "2027-01-01T20:50:24Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -114,7 +148,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-30T15:24:00Z",
-      "discovered_at": "2026-12-31T20:30:40Z",
+      "discovered_at": "2027-01-01T20:50:24Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -131,7 +165,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-29T16:17:00Z",
-      "discovered_at": "2026-12-31T20:30:40Z",
+      "discovered_at": "2027-01-01T20:50:24Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -148,7 +182,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-27T16:33:00Z",
-      "discovered_at": "2026-12-31T20:30:40Z",
+      "discovered_at": "2027-01-01T20:50:24Z",
       "signals": [
         "Price/reward amount mentioned"
       ],
@@ -165,7 +199,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-28T17:20:00Z",
-      "discovered_at": "2026-12-31T20:30:40Z",
+      "discovered_at": "2027-01-01T20:50:24Z",
       "signals": [],
       "priority_score": 0,
       "stage": "research_lead",
@@ -180,7 +214,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-28T16:35:00Z",
-      "discovered_at": "2026-12-31T20:30:40Z",
+      "discovered_at": "2027-01-01T20:50:24Z",
       "signals": [],
       "priority_score": 0,
       "stage": "research_lead",
@@ -195,7 +229,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-27T14:47:00Z",
-      "discovered_at": "2026-12-31T20:30:40Z",
+      "discovered_at": "2027-01-01T20:50:24Z",
       "signals": [],
       "priority_score": 0,
       "stage": "research_lead",
@@ -210,7 +244,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-27T14:39:00Z",
-      "discovered_at": "2026-12-31T20:30:40Z",
+      "discovered_at": "2027-01-01T20:50:24Z",
       "signals": [],
       "priority_score": 0,
       "stage": "research_lead",
@@ -225,7 +259,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-27T14:39:00Z",
-      "discovered_at": "2026-12-31T20:30:40Z",
+      "discovered_at": "2027-01-01T20:50:24Z",
       "signals": [],
       "priority_score": 0,
       "stage": "research_lead",
@@ -240,7 +274,7 @@
       "source": "The Krazy Coupon Lady RSS",
       "source_id": "kcl",
       "published_at": "2026-12-27T14:31:00Z",
-      "discovered_at": "2026-12-31T20:30:40Z",
+      "discovered_at": "2027-01-01T20:50:24Z",
       "signals": [],
       "priority_score": 0,
       "stage": "research_lead",
@@ -249,18 +283,20 @@
   ],
   "reviewed_deals": [],
   "changes": {
-    "date": "2026-12-31",
-    "checked_at": "2026-12-31T20:30:40Z",
-    "new": 2,
+    "date": "2027-01-01",
+    "checked_at": "2027-01-01T20:50:24Z",
+    "new": 4,
     "changed": 0,
-    "no_longer_in_feed": 1,
-    "total_leads": 14,
+    "no_longer_in_feed": 2,
+    "total_leads": 16,
     "sources_successful": 2,
     "sources_total": 2
   },
   "new_ids": [
-    "c73e8430775ab4688e",
-    "c6073fa404e34e1395"
+    "b29260ea04872ef8d1",
+    "5193045f576c68b338",
+    "ab2474b35095381152",
+    "025f323828a093a3d9"
   ],
   "updated_ids": [],
   "note": "Ranked deal values are only allowed for manually reviewed deals checked today. Feed leads are not confirmed coupon stacks."
